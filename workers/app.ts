@@ -98,16 +98,43 @@ async function getActiveMembership(
 export function createApp() {
   const app = new Hono<HonoAppEnv>();
 
-  // 嚴格 CORS：僅允許設定之明確來源（拒絕萬用字元搭配憑證）
+  // 嚴格 CORS：同源請求自動放行，跨來源僅允許設定之明確來源（拒絕萬用字元搭配憑證）
   app.use('/api/*', async (c, next) => {
-    const allowedOrigin = c.env.ALLOWED_ORIGIN || 'http://localhost:3000';
+    const requestOrigin = c.req.header('Origin');
+    const selfOrigin = new URL(c.req.url).origin;
+    const allowedOrigin = c.env.ALLOWED_ORIGIN;
     const corsHandler = cors({
-      origin: (origin) => (origin === allowedOrigin ? origin : ''),
+      origin: (origin) => {
+        if (!origin) return '';
+        if (origin === selfOrigin) return origin;
+        if (allowedOrigin && origin === allowedOrigin) return origin;
+        return '';
+      },
       allowMethods: ['GET', 'POST', 'DELETE', 'OPTIONS'],
       allowHeaders: ['Authorization', 'Content-Type'],
       maxAge: 600,
     });
+    if (!requestOrigin) {
+      await next();
+      return;
+    }
     return corsHandler(c, next);
+  });
+
+  // 若尚未於 Cloudflare 綁定 D1（DB），除健康檢查外回傳友善 503 訊息而非崩潰
+  app.use('/api/*', async (c, next) => {
+    const pathname = new URL(c.req.url).pathname;
+    if (pathname !== '/api/health' && !c.env?.DB) {
+      return c.json(
+        {
+          error: 'D1_NOT_BOUND',
+          message:
+            '尚未綁定 Cloudflare D1 資料庫（binding: DB）。前端已自動以本機離線模式運作。',
+        },
+        503
+      );
+    }
+    await next();
   });
 
   // 安全快取標頭：保護個人進度、私人筆記與小隊分享不被代理快取

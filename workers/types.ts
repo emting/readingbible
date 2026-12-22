@@ -66,8 +66,13 @@ export interface ActiveMembership {
   joined_at: string;
 }
 
+export interface AssetsFetcher {
+  fetch(request: Request | string): Promise<Response>;
+}
+
 export interface EnvBindings {
   DB: D1Database;
+  ASSETS?: AssetsFetcher;
   AUTH_JWT_SECRET: string;
   APP_TIMEZONE?: string;
   DEFAULT_GROUP_CODE?: string;
