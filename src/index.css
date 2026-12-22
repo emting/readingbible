@@ -1,18 +1,68 @@
 @import "tailwindcss";
 
 @layer base {
+  :root {
+    --ink: #133e37;
+    --muted: #536b62;
+    --jade: #1f604e;
+    --jade-dark: #12483a;
+    --rust: #9a472e;
+    --line: #d9e1d9;
+    --sand: #f8f8f3;
+    --wash: #e9f0e5;
+    --parchment: #f4eddb;
+    --note: #faf4e8;
+    --focus: #bb6b3f;
+  }
+
+  html {
+    background-color: #f8f8f3;
+    color: #133e37;
+    scroll-behavior: smooth;
+  }
+
   body {
-    font-family: "Plus Jakarta Sans", "Noto Sans TC", system-ui, -apple-system, sans-serif;
-    background-color: #F6F6F2;
-    color: #172621;
+    font-family: "Plus Jakarta Sans", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+    background-color: #f8f8f3;
+    color: #133e37;
+    line-height: 1.68;
   }
 
   .font-serif-tc {
-    font-family: "Noto Serif TC", Georgia, serif;
+    font-family: Georgia, "Noto Serif TC", "Songti TC", serif;
   }
 
   .font-mono-num {
-    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-family: "JetBrains Mono", Georgia, ui-monospace, monospace;
     font-variant-numeric: tabular-nums;
+  }
+
+  .pb-safe {
+    padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+  }
+}
+
+/* 跨代友善字級調整：供青年至長輩一鍵調整介面閱讀字體 */
+html[data-font-scale="standard"] {
+  font-size: 16px;
+}
+
+html[data-font-scale="comfortable"] {
+  font-size: 18px;
+}
+
+html[data-font-scale="large"] {
+  font-size: 20px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
   }
 }

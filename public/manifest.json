@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "讀經樂｜一起走完全本聖經",
+  "short_name": "讀經樂",
+  "description": "A131 新瓶裝新酒 119 天全本聖經共讀與 14 天陪讀 Web App，溫暖無壓力的教會小組同行空間。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1f604e",
+  "background_color": "#f8f8f3",
+  "lang": "zh-Hant-TW",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

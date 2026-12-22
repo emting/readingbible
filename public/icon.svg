@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="讀經樂">
+  <rect width="512" height="512" rx="112" fill="#1f604e"/>
+  <circle cx="256" cy="176" r="58" fill="#db9454"/>
+  <circle cx="256" cy="176" r="46" fill="#f3be7a"/>
+  <path d="M96 196 Q198 196 244 268 V388 Q172 326 96 334 Z" fill="#f8f8f3"/>
+  <path d="M416 196 Q314 196 268 268 V388 Q340 326 416 334 Z" fill="#f8f8f3"/>
+  <path d="M124 244 Q194 252 228 292 M388 244 Q318 252 284 292" stroke="#1f604e" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <path d="M124 286 Q190 294 228 326 M388 286 Q322 294 284 326" stroke="#1f604e" stroke-width="10" stroke-linecap="round" opacity="0.65" fill="none"/>
+</svg>
