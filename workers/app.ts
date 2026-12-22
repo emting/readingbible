@@ -431,6 +431,35 @@ export function createApp() {
     });
   });
 
+  // 小組整體共讀里程碑：只回傳全組加總（向下取整百章），不含任何個人欄位。
+  // 少於 5 人時不顯示數字，避免從加總反推個人進度。
+  app.get('/api/team/milestones', async (c) => {
+    const user = c.get('user');
+    const membership = await getActiveMembership(c.env.DB, user.user_id);
+    if (!membership) {
+      return c.json({ error: '您目前尚未加入任何共讀小隊。' }, 404);
+    }
+    const row = await c.env.DB.prepare(
+      `SELECT COUNT(DISTINCT tm.user_id) AS members, COUNT(rl.chapter_id) AS chapters
+       FROM team_memberships AS tm
+       LEFT JOIN reading_logs AS rl ON rl.user_id = tm.user_id
+       WHERE tm.group_id = ? AND tm.status = 'active'`
+    )
+      .bind(membership.group_id)
+      .first<{ members: number; chapters: number }>();
+
+    const enough = Number(row?.members ?? 0) >= 5;
+    const rounded = enough ? Math.floor(Number(row?.chapters ?? 0) / 100) * 100 : 0;
+    return c.json({
+      group_name: membership.group_name,
+      chapters_read_together: rounded > 0 ? rounded : null,
+      message:
+        rounded > 0
+          ? `全組一起讀過超過 ${rounded} 章了，謝謝每一位同行者。`
+          : '我們正一起出發，每一章都值得感恩。',
+    });
+  });
+
   // ==========================================================================
   // 3. GET /api/team/feed — 小隊同行互動牆
   //    - 嚴格依登入者目前有效小隊過濾（且只顯示 joined_at 之後的公開貼文）

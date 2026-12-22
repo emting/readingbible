@@ -393,6 +393,33 @@ export function TodayReadingView({
                   接續最早未讀（第 {progressStats.firstMissedDay} 天）
                 </button>
               )}
+            {progressStats.missedCount > 0 && (
+              <div className="grid gap-2">
+                <button
+                  type="button"
+                  className="rounded-xl border border-[#1f604e] bg-white px-4 py-3 font-semibold text-[#12483a]"
+                  onClick={() => {
+                    if (window.confirm('確定把先前的章節全部標記為讀過嗎？')) {
+                      toggleChapters(progressStats.missedChapterIds, 'check');
+                    }
+                  }}
+                >
+                  我都讀過了，一次補勾
+                </button>
+                <button
+                  type="button"
+                  className="rounded-xl border border-[#1f604e] bg-white px-4 py-3 font-semibold text-[#12483a]"
+                  onClick={() => {
+                    const daysLeft = Math.max(1, 133 - progressStats.todayNumber + 1);
+                    store.setPreferredExtraChapters(
+                      Math.min(10, Math.ceil(progressStats.missedCount / daysLeft))
+                    );
+                  }}
+                >
+                  平均分到剩下的日子
+                </button>
+              </div>
+            )}
           </div>
 
           <div className="bg-white border border-[#d9e1d9] rounded-2xl p-6 space-y-3">

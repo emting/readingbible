@@ -251,7 +251,7 @@ export default function App() {
             {store.profile.groupName} 試行版
           </span>
           <span>
-            新教 66 卷 1,189 章（119 天共讀＋14 天陪讀）· 不設公開排行與上線追蹤
+            新教 66 卷 1,189 章（119 天共讀＋14 天陪讀）· 不比較快慢、不追蹤上線
           </span>
         </div>
       </footer>

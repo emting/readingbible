@@ -33,6 +33,7 @@ const FONT_SCALE_OPTIONS: Array<{ value: FontScale; label: string; sample: strin
   { value: 'standard', label: '標準（16px）', sample: '日常適中' },
   { value: 'comfortable', label: '舒適（18px）', sample: '輕鬆好讀' },
   { value: 'large', label: '大字（20px）', sample: '長輩友善' },
+  { value: 'xlarge', label: '特大字（24px）', sample: '看得更清楚' },
 ];
 
 export function MyAndLeaderView({
