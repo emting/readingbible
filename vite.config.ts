@@ -22,6 +22,12 @@ export default defineConfig(() => {
           const distDir = path.resolve(import.meta.dirname, 'dist');
           const srcAssets = path.resolve(import.meta.dirname, 'src/assets');
           const distAssets = path.resolve(distDir, 'src/assets');
+          const swPath = path.join(distDir, 'sw.js');
+          if (fs.existsSync(swPath)) {
+            const files = fs.readdirSync(path.join(distDir, 'assets')).map((f) => `/assets/${f}`);
+            const sw = fs.readFileSync(swPath, 'utf8');
+            fs.writeFileSync(swPath, sw.replace('/*__BUILD_ASSETS__*/', JSON.stringify(files).slice(1, -1)));
+          }
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
           }

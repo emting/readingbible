@@ -75,6 +75,11 @@ for (const signedIn of [false, true]) {
   await openToday();
   await page.getByText('早段').first().waitFor();
   check(`${label} 離線重新開啟今日清單`, true);
+  await page.getByRole('button', { name: /小組|小隊|同行/ }).last().click();
+  const teamShown = await page.getByText(/新瓶裝新酒 · 活水小隊/).first()
+    .waitFor({ timeout: 5000 }).then(() => true, () => false);
+  check(`${label} 離線可開啟延後載入的分頁`, teamShown);
+  await openToday();
   await page.getByRole('button', { name: /段已讀完/ }).first().click();
   const queued = () => page.evaluate(() =>
     Object.entries(localStorage).filter(([k]) => k.includes('sync_queue')).flatMap(([, v]) => JSON.parse(v)).length);

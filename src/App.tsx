@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
 import {
   BookOpen,
   CalendarDays,
@@ -10,12 +10,14 @@ import {
 } from 'lucide-react';
 import { BrandLogoMark } from './components/HeroLandscapeArt';
 import { HomeView } from './components/HomeView';
-import { JourneyView } from './components/JourneyView';
-import { MyAndLeaderView } from './components/MyAndLeaderView';
 import { PWAInstallButton } from './components/PWAInstallButton';
-import { TeamView } from './components/TeamView';
 import { TodayReadingView } from './components/TodayReadingView';
 import { useBibleJoyStore } from './hooks/useBibleJoyStore';
+
+// 非首屏分頁延後載入；Service Worker 安裝時仍會預先快取，離線可用
+const JourneyView = lazy(() => import('./components/JourneyView').then((m) => ({ default: m.JourneyView })));
+const MyAndLeaderView = lazy(() => import('./components/MyAndLeaderView').then((m) => ({ default: m.MyAndLeaderView })));
+const TeamView = lazy(() => import('./components/TeamView').then((m) => ({ default: m.TeamView })));
 
 type AppTab = 'home' | 'today' | 'journey' | 'team' | 'my';
 type MySubTab = 'notes' | 'settings' | 'leader';
@@ -201,6 +203,7 @@ export default function App() {
           </div>
         )}
 
+        <Suspense fallback={<p role="status">載入中…</p>}>
         {activeTab === 'home' && (
           <HomeView
             store={store}
@@ -241,6 +244,7 @@ export default function App() {
             onGoJourney={() => navigateTab('journey')}
           />
         )}
+        </Suspense>
       </main>
 
       {/* 桌面版安靜頁尾 */}
