@@ -22,6 +22,23 @@ const SHARE_TYPES: ShareType[] = [
   'gratitude',
 ];
 
+function GroupMilestone() {
+  const [message, setMessage] = useState('');
+  useEffect(() => {
+    const token = window.sessionStorage.getItem('bible-joy:token');
+    if (!token || !navigator.onLine) return;
+    fetch('/api/team/milestones', { headers: { Authorization: `Bearer ${token}` } })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => setMessage(data?.message ?? ''))
+      .catch(() => {});
+  }, []);
+  return message ? (
+    <p role="status" className="mb-4 rounded-2xl bg-[#e9f0e5] p-4 text-[#12483a]">
+      {message}
+    </p>
+  ) : null;
+}
+
 export function TeamView({
   store,
   initialScriptureRef = '',
@@ -93,6 +110,7 @@ export function TeamView({
 
   return (
     <div className="space-y-6">
+      <GroupMilestone />
       <div className="space-y-1.5">
         <p className="text-sm font-bold text-[#9a472e]">
           {profile.groupCode} {profile.groupName} · {profile.teamName}
@@ -522,7 +540,7 @@ export function TeamView({
               小隊同行默契
             </h3>
             <p>1. 看見有人分享，先說你聽見了什麼，不急著給標準答案。</p>
-            <p>2. 這裡沒有排行榜，也不會自動催讀。</p>
+            <p>2. 這裡不比較快慢，也不會自動催讀。</p>
             <p>3. 轉述別人的分享或代禱前，請先取得當事人同意。</p>
           </div>
         </aside>

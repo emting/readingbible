@@ -10,7 +10,7 @@ import type { BibleProviderId } from '../utils/bibleLinks';
 import { buildChapterLookup, formatChapterIdsRange } from '../utils/verifyDataset';
 import { useOnlineStatus } from './useOnlineStatus';
 
-export type FontScale = 'standard' | 'comfortable' | 'large';
+export type FontScale = 'standard' | 'comfortable' | 'large' | 'xlarge';
 export type ReadMode = 'read' | 'audio' | 'paper';
 export type UserRole = 'member' | 'captain' | 'leader';
 export type ShareType =
@@ -72,8 +72,20 @@ export const PILOT_PROFILES: Record<PilotProfileId, PilotProfile> = {
   },
 };
 
+const TOKEN_KEY = 'bible-joy:token';
+
+function tokenSubject(token: string | null): string | null {
+  try {
+    const b64 = token!.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
+    return JSON.parse(atob(b64)).sub ?? null;
+  } catch {
+    return null;
+  }
+}
+
 export interface PendingChapterMutation {
   id: string;
+  owner?: string | null;
   action: 'check' | 'uncheck';
   chapter_ids: number[];
   read_mode: ReadMode;
@@ -311,7 +323,10 @@ export function useBibleJoyStore() {
   );
 
   // 登入 Bearer Token 僅保留於記憶體（Cloudflare Pages 部署登入後注入），絕不寫入 localStorage
-  const authTokenRef = useRef<string | null>(null);
+  const authTokenRef = useRef<string | null>(
+    typeof window === 'undefined' ? null : window.sessionStorage.getItem(TOKEN_KEY)
+  );
+  const flushingRef = useRef(false);
 
   const profile = PILOT_PROFILES[profileId];
 
@@ -498,63 +513,48 @@ export function useBibleJoyStore() {
 
   // 嘗試背景同步待送出的章節勾選佇列至 Cloudflare Pages Functions POST /api/me/chapters/toggle
   const flushSyncQueue = useCallback(async () => {
-    if (!navigator.onLine) return;
-    const currentQueue = safeReadJson<PendingChapterMutation[]>(
-      QUEUE_STORAGE_KEY,
-      []
+    const token = authTokenRef.current;
+    // 尚未登入時保留佇列、不送出，避免紀錄遺失
+    if (!navigator.onLine || !token || flushingRef.current) return;
+    const owner = tokenSubject(token);
+    const mine = safeReadJson<PendingChapterMutation[]>(QUEUE_STORAGE_KEY, []).filter(
+      (item) => item.owner === owner
     );
-    if (currentQueue.length === 0) return;
+    if (mine.length === 0) return;
 
+    flushingRef.current = true;
     setIsSyncing(true);
-    const remaining: PendingChapterMutation[] = [];
+    const done = new Set<string>();
 
-    for (const item of currentQueue) {
+    for (const item of mine) {
       try {
-        const headers: Record<string, string> = {
-          'Content-Type': 'application/json',
-        };
-        if (authTokenRef.current) {
-          headers.Authorization = `Bearer ${authTokenRef.current}`;
-        }
-
         const response = await fetch('/api/me/chapters/toggle', {
           method: 'POST',
-          headers,
+          headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
           body: JSON.stringify({
             action: item.action,
             chapter_ids: item.chapter_ids,
             read_mode: item.read_mode,
           }),
         });
-
-        const contentType = response.headers.get('content-type') || '';
-        if (response.ok && contentType.includes('application/json')) {
+        const isJson = (response.headers.get('content-type') || '').includes('application/json');
+        if (response.ok && isJson) {
           setApiMode('cloud');
-          // 同步成功，移出佇列
-          continue;
-        }
-
-        // 若為 404 / 非 JSON（代表純靜態預覽尚未啟動 wrangler pages dev），本機安全留存並標記 local_offline，不無限卡住
-        if (response.status === 404 || !contentType.includes('application/json')) {
+          done.add(item.id);
+        } else if (response.status === 400) {
+          done.add(item.id); // 格式錯誤重送也不會成功
+        } else {
           setApiMode('local_offline');
-          continue;
+          break; // 依序重送，避免勾選與取消順序顛倒
         }
-
-        // 若為 401（尚未登入雲端 JWT），在預覽模式保留本機狀態並跳出重試
-        if (response.status === 401) {
-          setApiMode('local_offline');
-          continue;
-        }
-
-        // 5xx 或暫時失敗 -> 留回佇列等待下次自動重試
-        remaining.push({ ...item, retries: item.retries + 1 });
       } catch {
-        // 網路中斷（捷運進隧道）-> 保留於 localStorage 佇列，恢復連線後自動重試
-        remaining.push({ ...item, retries: item.retries + 1 });
+        break;
       }
     }
 
-    setPendingQueue(remaining);
+    // 只移除已送出的項目，同步期間新增的勾選仍保留
+    setPendingQueue((prev) => prev.filter((item) => !done.has(item.id)));
+    flushingRef.current = false;
     setIsSyncing(false);
   }, []);
 
@@ -577,6 +577,7 @@ export function useBibleJoyStore() {
 
   // 啟動時探測 Cloudflare API 是否可用（/api/health）
   useEffect(() => {
+    if (!navigator.onLine) return;
     fetch('/api/health')
       .then((res) => {
         const ct = res.headers.get('content-type') || '';
@@ -612,28 +613,21 @@ export function useBibleJoyStore() {
         return Array.from(nextSet).sort((a, b) => a - b);
       });
 
-      const mutation: PendingChapterMutation = {
-        id: `mut_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
-        action,
-        chapter_ids: validIds,
-        read_mode: readMode,
-        queuedAt: new Date().toISOString(),
-        retries: 0,
-      };
-
-      setPendingQueue((prev) => {
-        const updated = [...prev, mutation];
-        try {
-          window.localStorage.setItem(QUEUE_STORAGE_KEY, JSON.stringify(updated));
-        } catch {
-          // ignore
-        }
-        return updated;
-      });
-
-      if (navigator.onLine) {
-        void flushSyncQueue();
+      // API 每次最多 50 章，大量補勾時分批排入佇列
+      const owner = tokenSubject(authTokenRef.current);
+      const mutations: PendingChapterMutation[] = [];
+      for (let i = 0; i < validIds.length; i += 50) {
+        mutations.push({
+          id: `mut_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+          owner,
+          action,
+          chapter_ids: validIds.slice(i, i + 50),
+          read_mode: readMode,
+          queuedAt: new Date().toISOString(),
+          retries: 0,
+        });
       }
+      setPendingQueue((prev) => [...prev, ...mutations]);
 
       if (nextCount === 1189) {
         showToast('恭喜走完全本 1,189 章聖經！可至「我的」寫下私人感恩回顧');
@@ -651,7 +645,7 @@ export function useBibleJoyStore() {
         );
       }
     },
-    [readMode, flushSyncQueue, showToast]
+    [readMode, showToast]
   );
 
   // 計算雙軌進度與智慧補讀（完全對應後端 workers/planHelpers.ts 演算法）

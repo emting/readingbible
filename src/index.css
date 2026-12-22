@@ -55,6 +55,21 @@ html[data-font-scale="large"] {
   font-size: 20px;
 }
 
+html[data-font-scale="xlarge"] {
+  font-size: 24px;
+}
+
+/* 手機大觸控熱區 */
+button,
+select,
+summary,
+textarea,
+a[href],
+input:not([type="checkbox"]):not([type="radio"]) {
+  min-height: 48px;
+  min-width: 48px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

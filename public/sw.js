@@ -7,7 +7,9 @@
 // 3. 首版嚴禁實作任何 Push Notification 自動催讀推播。
 // ============================================================================
 
-const CACHE_NAME = 'bible-joy-a131-v1';
+const CACHE_NAME = 'bible-joy-a131-v3';
+// 建置時由 vite.config.ts 填入所有分頁的程式檔
+const BUILD_ASSETS = [/*__BUILD_ASSETS__*/];
 const PRECACHE_URLS = [
   '/',
   '/manifest.json',
@@ -23,7 +25,12 @@ self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
       .open(CACHE_NAME)
-      .then((cache) => cache.addAll(PRECACHE_URLS))
+      .then(async (cache) => {
+        // 一併快取首頁引用的建置檔（含雜湊檔名），首次造訪後即可離線開啟
+        const html = await (await fetch('/', { cache: 'no-cache' })).text();
+        const assets = [...html.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)].map((m) => m[1]);
+        await cache.addAll([...new Set([...PRECACHE_URLS, ...assets, ...BUILD_ASSETS])]);
+      })
       .then(() => self.skipWaiting())
   );
 });
@@ -79,7 +86,7 @@ self.addEventListener('fetch', (event) => {
 
   // 4. 靜態資源（JS/CSS/JSON/字型/圖片）：Stale-While-Revalidate
   event.respondWith(
-    caches.match(request).then((cached) => {
+    caches.match(request, { ignoreVary: true }).then((cached) => {
       const networkFetch = fetch(request)
         .then((response) => {
           if (response && (response.ok || response.type === 'opaque')) {
