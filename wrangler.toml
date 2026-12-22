@@ -6,16 +6,16 @@
 # 直接執行 `bun run build && npx wrangler deploy`（或透過 Cloudflare Git 自動部署）即可上線。
 #
 # 【啟用正式 D1 資料庫同步（二選一）】
-# 方法 A：於 Cloudflare Dashboard → Workers → bible-joy-a131 → Settings → Bindings
+# 方法 A：於 Cloudflare Dashboard → Workers → readingbible → Settings → Bindings
 #         新增 D1 綁定（Variable name: DB）與密鑰 AUTH_JWT_SECRET。
 # 方法 B：於本地執行以下指令，並取消下方 [[d1_databases]] 註解填入真實 database_id：
 #   1. npx wrangler d1 create bible-joy-a131-db
 #   2. npx wrangler d1 execute bible-joy-a131-db --remote --file=./db/schema.sql
 #   3. npx wrangler d1 execute bible-joy-a131-db --remote --file=./db/seed_a131.sql
-#   4. npx wrangler secret put AUTH_JWT_SECRET
+#   4. npx wrangler secret put AUTH_JWT_SECRET --name readingbible
 # ============================================================================
 
-name = "bible-joy-a131"
+name = "readingbible"
 main = "workers/index.ts"
 compatibility_date = "2026-04-01"
 compatibility_flags = ["nodejs_compat"]
@@ -34,8 +34,8 @@ DEFAULT_GROUP_CODE = "A131"
 # ----------------------------------------------------------------------------
 # 建立 D1 資料庫後，取消下方註解並填入真實 database_id：
 # ----------------------------------------------------------------------------
-# [[d1_databases]]
-# binding = "DB"
-# database_name = "bible-joy-a131-db"
-# database_id = "在此貼上 wrangler d1 create 產生的 UUID"
-# migrations_dir = "db"
+[[d1_databases]]
+binding = "DB"
+database_name = "bible-joy-a131-db"
+database_id = "fb8a2b53-f312-4d07-8c8e-74a5bfc4aea9"
+migrations_dir = "db"
