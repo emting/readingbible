@@ -1,0 +1,4075 @@
+{
+  "plan_id": "a131_bible_119_v1",
+  "version": "1.0.0",
+  "title": "讀經樂｜一起走完全本聖經",
+  "cohort_trial": "A131 新瓶裝新酒",
+  "total_days": 119,
+  "companion_days": 14,
+  "total_weeks": 17,
+  "total_chapters": 1189,
+  "weeks": [
+    {
+      "week_number": 1,
+      "week_theme": "起初與應許",
+      "weekly_topic": "分享一個神先採取行動的片段。",
+      "day_start": 1,
+      "day_end": 7,
+      "display_range": "創世記 1 章 至 出埃及記 20 章"
+    },
+    {
+      "week_number": 2,
+      "week_theme": "在曠野學習同住",
+      "weekly_topic": "從繁複條例中找出一個受到保護的人。",
+      "day_start": 8,
+      "day_end": 14,
+      "display_range": "出埃及記 21 章 至 民數記 23 章"
+    },
+    {
+      "week_number": 3,
+      "week_theme": "記得與前行",
+      "weekly_topic": "說一件在環境轉換時仍想記住的事。",
+      "day_start": 15,
+      "day_end": 21,
+      "display_range": "民數記 24 章 至 約書亞記 23 章"
+    },
+    {
+      "week_number": 4,
+      "week_theme": "選擇與忠誠",
+      "weekly_topic": "分享一個曾被忽略、卻改變故事的人。",
+      "day_start": 22,
+      "day_end": 28,
+      "display_range": "約書亞記 24 章 至 撒母耳記下 13 章"
+    },
+    {
+      "week_number": 5,
+      "week_theme": "權力與聆聽",
+      "weekly_topic": "找出一次領袖接受或拒絕勸告的結果。",
+      "day_start": 29,
+      "day_end": 35,
+      "display_range": "撒母耳記下 14 章 至 歷代志上 12 章"
+    },
+    {
+      "week_number": 6,
+      "week_theme": "一同建造",
+      "weekly_topic": "說出一項常被忽略、卻支撐群體的服事。",
+      "day_start": 36,
+      "day_end": 42,
+      "display_range": "歷代志上 13 章 至 尼希米記 7 章"
+    },
+    {
+      "week_number": 7,
+      "week_theme": "沉默與陪伴",
+      "weekly_topic": "練習把一句急著給的答案，換成一句陪伴。",
+      "day_start": 43,
+      "day_end": 49,
+      "display_range": "尼希米記 8 章 至 詩篇 12 篇"
+    },
+    {
+      "week_number": 8,
+      "week_theme": "把真話帶到神面前",
+      "weekly_topic": "選一個能描述近況的詩篇意象。",
+      "day_start": 50,
+      "day_end": 56,
+      "display_range": "詩篇 13 篇 至 詩篇 82 篇"
+    },
+    {
+      "week_number": 9,
+      "week_theme": "從歌唱到智慧",
+      "weekly_topic": "選一句想帶進生活的禱告，用自己的話重述。",
+      "day_start": 57,
+      "day_end": 63,
+      "display_range": "詩篇 83 篇 至 箴言 2 章"
+    },
+    {
+      "week_number": 10,
+      "week_theme": "智慧與生活",
+      "weekly_topic": "選一個本週想實踐的說話或傾聽習慣。",
+      "day_start": 64,
+      "day_end": 70,
+      "display_range": "箴言 3 章 至 以賽亞書 21 章"
+    },
+    {
+      "week_number": 11,
+      "week_theme": "等候與呼召",
+      "weekly_topic": "分享一句想留給正在等候之人的話。",
+      "day_start": 71,
+      "day_end": 77,
+      "display_range": "以賽亞書 22 章 至 耶利米書 25 章"
+    },
+    {
+      "week_number": 12,
+      "week_theme": "失落中的盼望",
+      "weekly_topic": "練習陪一個人停留在哀傷中，不急著解釋。",
+      "day_start": 78,
+      "day_end": 84,
+      "display_range": "耶利米書 26 章 至 以西結書 38 章"
+    },
+    {
+      "week_number": 13,
+      "week_theme": "公義與憐憫",
+      "weekly_topic": "分享一個讓你重新看待鄰舍的片段。",
+      "day_start": 85,
+      "day_end": 91,
+      "display_range": "以西結書 39 章 至 哈該書 1 章"
+    },
+    {
+      "week_number": 14,
+      "week_theme": "從先知到耶穌",
+      "weekly_topic": "分享一個在福音書中重新遇見的舊約名字。",
+      "day_start": 92,
+      "day_end": 98,
+      "display_range": "哈該書 2 章 至 路加福音 7 章"
+    },
+    {
+      "week_number": 15,
+      "week_theme": "福音走進人群",
+      "weekly_topic": "記下一次從看見需要到採取行動的轉折。",
+      "day_start": 99,
+      "day_end": 105,
+      "display_range": "路加福音 8 章 至 羅馬書 4 章"
+    },
+    {
+      "week_number": 16,
+      "week_theme": "在差異中相愛",
+      "weekly_topic": "用一句具體的感謝回應一位同行者。",
+      "day_start": 106,
+      "day_end": 112,
+      "display_range": "羅馬書 5 章 至 提摩太前書 1 章"
+    },
+    {
+      "week_number": 17,
+      "week_theme": "持守與盼望",
+      "weekly_topic": "說出一段想重讀的經文，以及一位想感謝的人。",
+      "day_start": 113,
+      "day_end": 119,
+      "display_range": "提摩太前書 2 章 至 啟示錄 22 章"
+    }
+  ],
+  "days": [
+    {
+      "day_number": 1,
+      "week_number": 1,
+      "chapter_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "display_range": "創世記 1–10 章",
+      "morning_chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "evening_chapters": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "observation_prompt": "留意「神看」在創造敘事中反覆出現的地方。",
+      "pace_note": null
+    },
+    {
+      "day_number": 2,
+      "week_number": 1,
+      "chapter_ids": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "display_range": "創世記 11–20 章",
+      "morning_chapters": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "evening_chapters": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "observation_prompt": "跟著亞伯蘭走過的地名，記下一次離開。",
+      "pace_note": null
+    },
+    {
+      "day_number": 3,
+      "week_number": 1,
+      "chapter_ids": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "display_range": "創世記 21–30 章",
+      "morning_chapters": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "evening_chapters": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "observation_prompt": "看看相同的應許如何進入不同家庭。",
+      "pace_note": null
+    },
+    {
+      "day_number": 4,
+      "week_number": 1,
+      "chapter_ids": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "display_range": "創世記 31–40 章",
+      "morning_chapters": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "evening_chapters": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "observation_prompt": "留意約瑟的處境改變時，有哪些話一再出現。",
+      "pace_note": null
+    },
+    {
+      "day_number": 5,
+      "week_number": 1,
+      "chapter_ids": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "display_range": "創世記 41–50 章",
+      "morning_chapters": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "evening_chapters": [
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "observation_prompt": "比較約瑟與兄長初見和相認時的對話。",
+      "pace_note": null
+    },
+    {
+      "day_number": 6,
+      "week_number": 1,
+      "chapter_ids": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "display_range": "出埃及記 1–10 章",
+      "morning_chapters": [
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "evening_chapters": [
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "observation_prompt": "聽聽摩西在呼召面前提出的顧慮。",
+      "pace_note": null
+    },
+    {
+      "day_number": 7,
+      "week_number": 1,
+      "chapter_ids": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "display_range": "出埃及記 11–20 章",
+      "morning_chapters": [
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "evening_chapters": [
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "observation_prompt": "把過紅海前後，百姓說過的話並排來看。",
+      "pace_note": null
+    },
+    {
+      "day_number": 8,
+      "week_number": 2,
+      "chapter_ids": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "display_range": "出埃及記 21–30 章",
+      "morning_chapters": [
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "evening_chapters": [
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "observation_prompt": "找出一條與借貸或待人有關的規定。",
+      "pace_note": null
+    },
+    {
+      "day_number": 9,
+      "week_number": 2,
+      "chapter_ids": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "display_range": "出埃及記 31–40 章",
+      "morning_chapters": [
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "evening_chapters": [
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "observation_prompt": "對照山下的金牛犢與後來甘心獻上的材料。",
+      "pace_note": null
+    },
+    {
+      "day_number": 10,
+      "week_number": 2,
+      "chapter_ids": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "display_range": "利未記 1–10 章",
+      "morning_chapters": [
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "evening_chapters": [
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "observation_prompt": "讀獻祭條例時，先圈出重複的動作。",
+      "pace_note": null
+    },
+    {
+      "day_number": 11,
+      "week_number": 2,
+      "chapter_ids": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "display_range": "利未記 11–20 章",
+      "morning_chapters": [
+        101,
+        102,
+        103,
+        104
+      ],
+      "evening_chapters": [
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "observation_prompt": "留意聖潔如何延伸到收割、工價和鄰舍。",
+      "pace_note": "利未記 13–14 章潔淨條例篇幅較長（合計 116 節），已調整為早 4 章、晚 6 章，平衡早晚閱讀負擔。"
+    },
+    {
+      "day_number": 12,
+      "week_number": 2,
+      "chapter_ids": [
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "display_range": "利未記 21–27 章、民數記 1–3 章",
+      "morning_chapters": [
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "evening_chapters": [
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "observation_prompt": "從節期、安息年和安營的規定看群體的節奏。",
+      "pace_note": null
+    },
+    {
+      "day_number": 13,
+      "week_number": 2,
+      "chapter_ids": [
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "display_range": "民數記 4–13 章",
+      "morning_chapters": [
+        121,
+        122,
+        123,
+        124
+      ],
+      "evening_chapters": [
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "observation_prompt": "在隊伍出發與埋怨之間，留意情緒轉折。",
+      "pace_note": "民數記 7 章共 89 節為聖經次長章節（十二支派獻禮），已調整為早 4 章、晚 6 章，建議可搭配音訊輕鬆聽讀。"
+    },
+    {
+      "day_number": 14,
+      "week_number": 2,
+      "chapter_ids": [
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "display_range": "民數記 14–23 章",
+      "morning_chapters": [
+        131,
+        132,
+        133,
+        134,
+        135
+      ],
+      "evening_chapters": [
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "observation_prompt": "比較探子回報與百姓回應的用詞。",
+      "pace_note": null
+    },
+    {
+      "day_number": 15,
+      "week_number": 3,
+      "chapter_ids": [
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150
+      ],
+      "display_range": "民數記 24–33 章",
+      "morning_chapters": [
+        141,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "evening_chapters": [
+        147,
+        148,
+        149,
+        150
+      ],
+      "observation_prompt": "跟著曠野地名走一遍，留意停留和出發。",
+      "pace_note": "民數記 26、31、33 章（數點人口與曠野行程）篇幅較長，已調整為早 6 章、晚 4 章以平均閱讀節奏。"
+    },
+    {
+      "day_number": 16,
+      "week_number": 3,
+      "chapter_ids": [
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160
+      ],
+      "display_range": "民數記 34–36 章、申命記 1–7 章",
+      "morning_chapters": [
+        151,
+        152,
+        153,
+        154,
+        155
+      ],
+      "evening_chapters": [
+        156,
+        157,
+        158,
+        159,
+        160
+      ],
+      "observation_prompt": "記下一處摩西要下一代記住的往事。",
+      "pace_note": null
+    },
+    {
+      "day_number": 17,
+      "week_number": 3,
+      "chapter_ids": [
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170
+      ],
+      "display_range": "申命記 8–17 章",
+      "morning_chapters": [
+        161,
+        162,
+        163,
+        164,
+        165
+      ],
+      "evening_chapters": [
+        166,
+        167,
+        168,
+        169,
+        170
+      ],
+      "observation_prompt": "留意反覆出現的「記念」與「不可忘記」。",
+      "pace_note": null
+    },
+    {
+      "day_number": 18,
+      "week_number": 3,
+      "chapter_ids": [
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180
+      ],
+      "display_range": "申命記 18–27 章",
+      "morning_chapters": [
+        171,
+        172,
+        173,
+        174,
+        175
+      ],
+      "evening_chapters": [
+        176,
+        177,
+        178,
+        179,
+        180
+      ],
+      "observation_prompt": "找出一條照顧弱勢者的具體做法。",
+      "pace_note": null
+    },
+    {
+      "day_number": 19,
+      "week_number": 3,
+      "chapter_ids": [
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      "display_range": "申命記 28–34 章、約書亞記 1–3 章",
+      "morning_chapters": [
+        181,
+        182,
+        183,
+        184
+      ],
+      "evening_chapters": [
+        185,
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      "observation_prompt": "對照摩西臨別的話與約書亞領受的吩咐。",
+      "pace_note": "申命記 28 章（68 節）與 32 章（摩西之歌，52 節）篇幅較長，已調整為早 4 章、晚 6 章，讓早晚節奏更從容。"
+    },
+    {
+      "day_number": 20,
+      "week_number": 3,
+      "chapter_ids": [
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "display_range": "約書亞記 4–13 章",
+      "morning_chapters": [
+        191,
+        192,
+        193,
+        194,
+        195
+      ],
+      "evening_chapters": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "observation_prompt": "讀征戰敘事時，留下一處需要慢慢理解的張力。",
+      "pace_note": null
+    },
+    {
+      "day_number": 21,
+      "week_number": 3,
+      "chapter_ids": [
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210
+      ],
+      "display_range": "約書亞記 14–23 章",
+      "morning_chapters": [
+        201,
+        202,
+        203,
+        204,
+        205
+      ],
+      "evening_chapters": [
+        206,
+        207,
+        208,
+        209,
+        210
+      ],
+      "observation_prompt": "從分地名單中找一個被具體記下的家庭。",
+      "pace_note": null
+    },
+    {
+      "day_number": 22,
+      "week_number": 4,
+      "chapter_ids": [
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220
+      ],
+      "display_range": "約書亞記 24 章、士師記 1–9 章",
+      "morning_chapters": [
+        211,
+        212,
+        213,
+        214,
+        215
+      ],
+      "evening_chapters": [
+        216,
+        217,
+        218,
+        219,
+        220
+      ],
+      "observation_prompt": "留意百姓立約之後，士師記反覆出現的循環。",
+      "pace_note": null
+    },
+    {
+      "day_number": 23,
+      "week_number": 4,
+      "chapter_ids": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230
+      ],
+      "display_range": "士師記 10–19 章",
+      "morning_chapters": [
+        221,
+        222,
+        223,
+        224,
+        225
+      ],
+      "evening_chapters": [
+        226,
+        227,
+        228,
+        229,
+        230
+      ],
+      "observation_prompt": "記一個人物的力量與限制同時顯露的場景。",
+      "pace_note": null
+    },
+    {
+      "day_number": 24,
+      "week_number": 4,
+      "chapter_ids": [
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240
+      ],
+      "display_range": "士師記 20–21 章、路得記 1–4 章、撒母耳記上 1–4 章",
+      "morning_chapters": [
+        231,
+        232,
+        233,
+        234,
+        235
+      ],
+      "evening_chapters": [
+        236,
+        237,
+        238,
+        239,
+        240
+      ],
+      "observation_prompt": "從士師記走到路得記，留意敘事氣氛的轉變。",
+      "pace_note": null
+    },
+    {
+      "day_number": 25,
+      "week_number": 4,
+      "chapter_ids": [
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250
+      ],
+      "display_range": "撒母耳記上 5–14 章",
+      "morning_chapters": [
+        241,
+        242,
+        243,
+        244,
+        245
+      ],
+      "evening_chapters": [
+        246,
+        247,
+        248,
+        249,
+        250
+      ],
+      "observation_prompt": "對照撒母耳的提醒與百姓對君王的期待。",
+      "pace_note": null
+    },
+    {
+      "day_number": 26,
+      "week_number": 4,
+      "chapter_ids": [
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260
+      ],
+      "display_range": "撒母耳記上 15–24 章",
+      "morning_chapters": [
+        251,
+        252,
+        253,
+        254,
+        255
+      ],
+      "evening_chapters": [
+        256,
+        257,
+        258,
+        259,
+        260
+      ],
+      "observation_prompt": "看看大衛在可以報復時作出的選擇。",
+      "pace_note": null
+    },
+    {
+      "day_number": 27,
+      "week_number": 4,
+      "chapter_ids": [
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270
+      ],
+      "display_range": "撒母耳記上 25–31 章、撒母耳記下 1–3 章",
+      "morning_chapters": [
+        261,
+        262,
+        263,
+        264,
+        265
+      ],
+      "evening_chapters": [
+        266,
+        267,
+        268,
+        269,
+        270
+      ],
+      "observation_prompt": "留意大衛如何回應掃羅與約拿單的死訊。",
+      "pace_note": null
+    },
+    {
+      "day_number": 28,
+      "week_number": 4,
+      "chapter_ids": [
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280
+      ],
+      "display_range": "撒母耳記下 4–13 章",
+      "morning_chapters": [
+        271,
+        272,
+        273,
+        274,
+        275
+      ],
+      "evening_chapters": [
+        276,
+        277,
+        278,
+        279,
+        280
+      ],
+      "observation_prompt": "留意大衛與米非波設之間的對話。",
+      "pace_note": null
+    },
+    {
+      "day_number": 29,
+      "week_number": 5,
+      "chapter_ids": [
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290
+      ],
+      "display_range": "撒母耳記下 14–23 章",
+      "morning_chapters": [
+        281,
+        282,
+        283,
+        284,
+        285
+      ],
+      "evening_chapters": [
+        286,
+        287,
+        288,
+        289,
+        290
+      ],
+      "observation_prompt": "順著押沙龍的故事，留意父子之間未說清的話。",
+      "pace_note": null
+    },
+    {
+      "day_number": 30,
+      "week_number": 5,
+      "chapter_ids": [
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300
+      ],
+      "display_range": "撒母耳記下 24 章、列王紀上 1–9 章",
+      "morning_chapters": [
+        291,
+        292,
+        293,
+        294,
+        295,
+        296
+      ],
+      "evening_chapters": [
+        297,
+        298,
+        299,
+        300
+      ],
+      "observation_prompt": "讀所羅門的禱告，記下他所掛念的人。",
+      "pace_note": "列王紀上 8 章（所羅門獻殿禱告）共 66 節且 7 章亦較長，已調整為早 6 章、晚 4 章，讓晚間能靜心細讀獻殿禱告。"
+    },
+    {
+      "day_number": 31,
+      "week_number": 5,
+      "chapter_ids": [
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310
+      ],
+      "display_range": "列王紀上 10–19 章",
+      "morning_chapters": [
+        301,
+        302,
+        303,
+        304,
+        305
+      ],
+      "evening_chapters": [
+        306,
+        307,
+        308,
+        309,
+        310
+      ],
+      "observation_prompt": "比較羅波安聽到的兩種建議。",
+      "pace_note": null
+    },
+    {
+      "day_number": 32,
+      "week_number": 5,
+      "chapter_ids": [
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320
+      ],
+      "display_range": "列王紀上 20–22 章、列王紀下 1–7 章",
+      "morning_chapters": [
+        311,
+        312,
+        313,
+        314,
+        315
+      ],
+      "evening_chapters": [
+        316,
+        317,
+        318,
+        319,
+        320
+      ],
+      "observation_prompt": "留意以利亞和以利沙身邊的小人物。",
+      "pace_note": null
+    },
+    {
+      "day_number": 33,
+      "week_number": 5,
+      "chapter_ids": [
+        321,
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330
+      ],
+      "display_range": "列王紀下 8–17 章",
+      "morning_chapters": [
+        321,
+        322,
+        323,
+        324,
+        325
+      ],
+      "evening_chapters": [
+        326,
+        327,
+        328,
+        329,
+        330
+      ],
+      "observation_prompt": "記下一次先知與君王對話中的分歧。",
+      "pace_note": null
+    },
+    {
+      "day_number": 34,
+      "week_number": 5,
+      "chapter_ids": [
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340
+      ],
+      "display_range": "列王紀下 18–25 章、歷代志上 1–2 章",
+      "morning_chapters": [
+        331,
+        332,
+        333,
+        334,
+        335
+      ],
+      "evening_chapters": [
+        336,
+        337,
+        338,
+        339,
+        340
+      ],
+      "observation_prompt": "留意改革、失落與家譜之間的敘事轉換。",
+      "pace_note": null
+    },
+    {
+      "day_number": 35,
+      "week_number": 5,
+      "chapter_ids": [
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350
+      ],
+      "display_range": "歷代志上 3–12 章",
+      "morning_chapters": [
+        341,
+        342,
+        343,
+        344
+      ],
+      "evening_chapters": [
+        345,
+        346,
+        347,
+        348,
+        349,
+        350
+      ],
+      "observation_prompt": "從家譜和勇士名單中，認出一個熟悉的名字。",
+      "pace_note": "歷代志上 6 章利未人家譜長達 81 節，已調整為早 4 章、晚 6 章；讀家譜時可用聽讀方式流暢走過，不必逐名停頓。"
+    },
+    {
+      "day_number": 36,
+      "week_number": 6,
+      "chapter_ids": [
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360
+      ],
+      "display_range": "歷代志上 13–22 章",
+      "morning_chapters": [
+        351,
+        352,
+        353,
+        354,
+        355
+      ],
+      "evening_chapters": [
+        356,
+        357,
+        358,
+        359,
+        360
+      ],
+      "observation_prompt": "留意大衛預備建殿時交託出去的工作。",
+      "pace_note": null
+    },
+    {
+      "day_number": 37,
+      "week_number": 6,
+      "chapter_ids": [
+        361,
+        362,
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        369,
+        370
+      ],
+      "display_range": "歷代志上 23–29 章、歷代志下 1–3 章",
+      "morning_chapters": [
+        361,
+        362,
+        363,
+        364,
+        365
+      ],
+      "evening_chapters": [
+        366,
+        367,
+        368,
+        369,
+        370
+      ],
+      "observation_prompt": "找出敬拜背後一項具體分工。",
+      "pace_note": null
+    },
+    {
+      "day_number": 38,
+      "week_number": 6,
+      "chapter_ids": [
+        371,
+        372,
+        373,
+        374,
+        375,
+        376,
+        377,
+        378,
+        379,
+        380
+      ],
+      "display_range": "歷代志下 4–13 章",
+      "morning_chapters": [
+        371,
+        372,
+        373,
+        374,
+        375
+      ],
+      "evening_chapters": [
+        376,
+        377,
+        378,
+        379,
+        380
+      ],
+      "observation_prompt": "讀獻殿禱告，留意人在困境中轉向神的方式。",
+      "pace_note": null
+    },
+    {
+      "day_number": 39,
+      "week_number": 6,
+      "chapter_ids": [
+        381,
+        382,
+        383,
+        384,
+        385,
+        386,
+        387,
+        388,
+        389,
+        390
+      ],
+      "display_range": "歷代志下 14–23 章",
+      "morning_chapters": [
+        381,
+        382,
+        383,
+        384,
+        385
+      ],
+      "evening_chapters": [
+        386,
+        387,
+        388,
+        389,
+        390
+      ],
+      "observation_prompt": "比較不同君王遭遇危機時尋求幫助的對象。",
+      "pace_note": null
+    },
+    {
+      "day_number": 40,
+      "week_number": 6,
+      "chapter_ids": [
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400
+      ],
+      "display_range": "歷代志下 24–33 章",
+      "morning_chapters": [
+        391,
+        392,
+        393,
+        394,
+        395
+      ],
+      "evening_chapters": [
+        396,
+        397,
+        398,
+        399,
+        400
+      ],
+      "observation_prompt": "留意重新開始敬拜時，誰先動手預備。",
+      "pace_note": null
+    },
+    {
+      "day_number": 41,
+      "week_number": 6,
+      "chapter_ids": [
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410
+      ],
+      "display_range": "歷代志下 34–36 章、以斯拉記 1–7 章",
+      "morning_chapters": [
+        401,
+        402,
+        403,
+        404,
+        405
+      ],
+      "evening_chapters": [
+        406,
+        407,
+        408,
+        409,
+        410
+      ],
+      "observation_prompt": "讀回歸的故事，留意有人歡呼、有人哭泣的時刻。",
+      "pace_note": null
+    },
+    {
+      "day_number": 42,
+      "week_number": 6,
+      "chapter_ids": [
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420
+      ],
+      "display_range": "以斯拉記 8–10 章、尼希米記 1–7 章",
+      "morning_chapters": [
+        411,
+        412,
+        413,
+        414,
+        415,
+        416
+      ],
+      "evening_chapters": [
+        417,
+        418,
+        419,
+        420
+      ],
+      "observation_prompt": "看看尼希米如何把禱告與實際分工連在一起。",
+      "pace_note": "尼希米記 7 章歸回名單長達 73 節，已調整為早 6 章、晚 4 章，讓晚間讀名單時更有餘裕。"
+    },
+    {
+      "day_number": 43,
+      "week_number": 7,
+      "chapter_ids": [
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428,
+        429,
+        430
+      ],
+      "display_range": "尼希米記 8–13 章、以斯帖記 1–4 章",
+      "morning_chapters": [
+        421,
+        422,
+        423,
+        424,
+        425
+      ],
+      "evening_chapters": [
+        426,
+        427,
+        428,
+        429,
+        430
+      ],
+      "observation_prompt": "留意眾人聽見律法之後彼此分享的舉動。",
+      "pace_note": null
+    },
+    {
+      "day_number": 44,
+      "week_number": 7,
+      "chapter_ids": [
+        431,
+        432,
+        433,
+        434,
+        435,
+        436,
+        437,
+        438,
+        439,
+        440
+      ],
+      "display_range": "以斯帖記 5–10 章、約伯記 1–4 章",
+      "morning_chapters": [
+        431,
+        432,
+        433,
+        434,
+        435
+      ],
+      "evening_chapters": [
+        436,
+        437,
+        438,
+        439,
+        440
+      ],
+      "observation_prompt": "從以斯帖記進到約伯記，留意兩種危機。",
+      "pace_note": null
+    },
+    {
+      "day_number": 45,
+      "week_number": 7,
+      "chapter_ids": [
+        441,
+        442,
+        443,
+        444,
+        445,
+        446,
+        447,
+        448,
+        449,
+        450
+      ],
+      "display_range": "約伯記 5–14 章",
+      "morning_chapters": [
+        441,
+        442,
+        443,
+        444,
+        445
+      ],
+      "evening_chapters": [
+        446,
+        447,
+        448,
+        449,
+        450
+      ],
+      "observation_prompt": "讀朋友的第一輪發言，分辨陪伴和解釋的差別。",
+      "pace_note": null
+    },
+    {
+      "day_number": 46,
+      "week_number": 7,
+      "chapter_ids": [
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460
+      ],
+      "display_range": "約伯記 15–24 章",
+      "morning_chapters": [
+        451,
+        452,
+        453,
+        454,
+        455
+      ],
+      "evening_chapters": [
+        456,
+        457,
+        458,
+        459,
+        460
+      ],
+      "observation_prompt": "記下約伯希望朋友如何聽他說話。",
+      "pace_note": null
+    },
+    {
+      "day_number": 47,
+      "week_number": 7,
+      "chapter_ids": [
+        461,
+        462,
+        463,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470
+      ],
+      "display_range": "約伯記 25–34 章",
+      "morning_chapters": [
+        461,
+        462,
+        463,
+        464,
+        465
+      ],
+      "evening_chapters": [
+        466,
+        467,
+        468,
+        469,
+        470
+      ],
+      "observation_prompt": "留意約伯如何描述從前與現在的生活。",
+      "pace_note": null
+    },
+    {
+      "day_number": 48,
+      "week_number": 7,
+      "chapter_ids": [
+        471,
+        472,
+        473,
+        474,
+        475,
+        476,
+        477,
+        478,
+        479,
+        480
+      ],
+      "display_range": "約伯記 35–42 章、詩篇 1–2 篇",
+      "morning_chapters": [
+        471,
+        472,
+        473,
+        474,
+        475
+      ],
+      "evening_chapters": [
+        476,
+        477,
+        478,
+        479,
+        480
+      ],
+      "observation_prompt": "讀神的回應，記下一個自然界的畫面。",
+      "pace_note": null
+    },
+    {
+      "day_number": 49,
+      "week_number": 7,
+      "chapter_ids": [
+        481,
+        482,
+        483,
+        484,
+        485,
+        486,
+        487,
+        488,
+        489,
+        490
+      ],
+      "display_range": "詩篇 3–12 篇",
+      "morning_chapters": [
+        481,
+        482,
+        483,
+        484,
+        485
+      ],
+      "evening_chapters": [
+        486,
+        487,
+        488,
+        489,
+        490
+      ],
+      "observation_prompt": "看看詩人如何把夜裡的害怕化成禱告。",
+      "pace_note": null
+    },
+    {
+      "day_number": 50,
+      "week_number": 8,
+      "chapter_ids": [
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "display_range": "詩篇 13–22 篇",
+      "morning_chapters": [
+        491,
+        492,
+        493,
+        494,
+        495,
+        496
+      ],
+      "evening_chapters": [
+        497,
+        498,
+        499,
+        500
+      ],
+      "observation_prompt": "留意詩人在恐懼中如何稱呼神。",
+      "pace_note": "詩篇 13–17 篇篇幅簡短，而 18 篇（大衛讚美詩）共 50 節，已調整為早 6 篇、晚 4 篇以平衡早晚份量。"
+    },
+    {
+      "day_number": 51,
+      "week_number": 8,
+      "chapter_ids": [
+        501,
+        502,
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509,
+        510
+      ],
+      "display_range": "詩篇 23–32 篇",
+      "morning_chapters": [
+        501,
+        502,
+        503,
+        504,
+        505
+      ],
+      "evening_chapters": [
+        506,
+        507,
+        508,
+        509,
+        510
+      ],
+      "observation_prompt": "找出一句從呼求轉向信靠的禱告。",
+      "pace_note": null
+    },
+    {
+      "day_number": 52,
+      "week_number": 8,
+      "chapter_ids": [
+        511,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        520
+      ],
+      "display_range": "詩篇 33–42 篇",
+      "morning_chapters": [
+        511,
+        512,
+        513,
+        514
+      ],
+      "evening_chapters": [
+        515,
+        516,
+        517,
+        518,
+        519,
+        520
+      ],
+      "observation_prompt": "記下詩人用來形容等待的畫面。",
+      "pace_note": "詩篇 37 篇共 40 節且前段較集中，已調整為早 4 篇、晚 6 篇，讓早晚閱讀時間更均衡。"
+    },
+    {
+      "day_number": 53,
+      "week_number": 8,
+      "chapter_ids": [
+        521,
+        522,
+        523,
+        524,
+        525,
+        526,
+        527,
+        528,
+        529,
+        530
+      ],
+      "display_range": "詩篇 43–52 篇",
+      "morning_chapters": [
+        521,
+        522,
+        523,
+        524,
+        525
+      ],
+      "evening_chapters": [
+        526,
+        527,
+        528,
+        529,
+        530
+      ],
+      "observation_prompt": "比較詩人談自己的過錯與別人的傷害時所用的詞。",
+      "pace_note": null
+    },
+    {
+      "day_number": 54,
+      "week_number": 8,
+      "chapter_ids": [
+        531,
+        532,
+        533,
+        534,
+        535,
+        536,
+        537,
+        538,
+        539,
+        540
+      ],
+      "display_range": "詩篇 53–62 篇",
+      "morning_chapters": [
+        531,
+        532,
+        533,
+        534,
+        535
+      ],
+      "evening_chapters": [
+        536,
+        537,
+        538,
+        539,
+        540
+      ],
+      "observation_prompt": "找一個讓人能暫時歇息的意象。",
+      "pace_note": null
+    },
+    {
+      "day_number": 55,
+      "week_number": 8,
+      "chapter_ids": [
+        541,
+        542,
+        543,
+        544,
+        545,
+        546,
+        547,
+        548,
+        549,
+        550
+      ],
+      "display_range": "詩篇 63–72 篇",
+      "morning_chapters": [
+        541,
+        542,
+        543,
+        544,
+        545,
+        546
+      ],
+      "evening_chapters": [
+        547,
+        548,
+        549,
+        550
+      ],
+      "observation_prompt": "聽聽個人的呼聲如何變成群體的禱告。",
+      "pace_note": "詩篇 63–67 篇多為短詩，68–69 篇篇幅較長（各逾 35 節），已調整為早 6 篇、晚 4 篇以平衡早晚份量。"
+    },
+    {
+      "day_number": 56,
+      "week_number": 8,
+      "chapter_ids": [
+        551,
+        552,
+        553,
+        554,
+        555,
+        556,
+        557,
+        558,
+        559,
+        560
+      ],
+      "display_range": "詩篇 73–82 篇",
+      "morning_chapters": [
+        551,
+        552,
+        553,
+        554,
+        555
+      ],
+      "evening_chapters": [
+        556,
+        557,
+        558,
+        559,
+        560
+      ],
+      "observation_prompt": "留意詩人如何向下一代講述往事。",
+      "pace_note": "詩篇 78 篇長達 72 節（回顧以色列歷史的長詩），維持早晚各 5 篇，晚間可分段慢慢聽讀。"
+    },
+    {
+      "day_number": 57,
+      "week_number": 9,
+      "chapter_ids": [
+        561,
+        562,
+        563,
+        564,
+        565,
+        566,
+        567,
+        568,
+        569,
+        570
+      ],
+      "display_range": "詩篇 83–92 篇",
+      "morning_chapters": [
+        561,
+        562,
+        563,
+        564,
+        565,
+        566
+      ],
+      "evening_chapters": [
+        567,
+        568,
+        569,
+        570
+      ],
+      "observation_prompt": "留意詩人在時間與有限面前的禱告。",
+      "pace_note": "詩篇 89 篇共 52 節，已微調為早 6 篇、晚 4 篇，讓晚間能從容體會大衛之約的禱告。"
+    },
+    {
+      "day_number": 58,
+      "week_number": 9,
+      "chapter_ids": [
+        571,
+        572,
+        573,
+        574,
+        575,
+        576,
+        577,
+        578,
+        579,
+        580
+      ],
+      "display_range": "詩篇 93–102 篇",
+      "morning_chapters": [
+        571,
+        572,
+        573,
+        574,
+        575
+      ],
+      "evening_chapters": [
+        576,
+        577,
+        578,
+        579,
+        580
+      ],
+      "observation_prompt": "從受造之物的描寫中挑一個日常可見的畫面。",
+      "pace_note": null
+    },
+    {
+      "day_number": 59,
+      "week_number": 9,
+      "chapter_ids": [
+        581,
+        582,
+        583,
+        584,
+        585,
+        586,
+        587,
+        588,
+        589,
+        590
+      ],
+      "display_range": "詩篇 103–112 篇",
+      "morning_chapters": [
+        581,
+        582,
+        583,
+        584
+      ],
+      "evening_chapters": [
+        585,
+        586,
+        587,
+        588,
+        589,
+        590
+      ],
+      "observation_prompt": "在回顧歷史的詩中，記下重複的副歌。",
+      "pace_note": "詩篇 104–107 篇皆為長篇頌讚與歷史詩（合計逾 170 節），已調整為早 4 篇、晚 6 篇，平均分配早晚份量。"
+    },
+    {
+      "day_number": 60,
+      "week_number": 9,
+      "chapter_ids": [
+        591,
+        592,
+        593,
+        594,
+        595,
+        596,
+        597,
+        598,
+        599,
+        600
+      ],
+      "display_range": "詩篇 113–122 篇",
+      "morning_chapters": [
+        591,
+        592,
+        593,
+        594,
+        595,
+        596
+      ],
+      "evening_chapters": [
+        597,
+        598,
+        599,
+        600
+      ],
+      "observation_prompt": "詩篇 119 篇可另分幾次讀，讀完整篇再勾記。",
+      "pace_note": "本日包含聖經最長章節「詩篇 119 篇」（176 節）與最短章節「詩篇 117 篇」（2 節），已調整為早 6 篇（詩篇 113–118 篇）、晚 4 篇（詩篇 119–122 篇）；詩篇 119 篇建議分多次慢慢讀，讀完整篇再勾記。"
+    },
+    {
+      "day_number": 61,
+      "week_number": 9,
+      "chapter_ids": [
+        601,
+        602,
+        603,
+        604,
+        605,
+        606,
+        607,
+        608,
+        609,
+        610
+      ],
+      "display_range": "詩篇 123–132 篇",
+      "morning_chapters": [
+        601,
+        602,
+        603,
+        604,
+        605,
+        606
+      ],
+      "evening_chapters": [
+        607,
+        608,
+        609,
+        610
+      ],
+      "observation_prompt": "跟著上行之詩，記下一個同行的畫面。",
+      "pace_note": "本日多為極短的上行之詩（詩篇 123–131 篇每篇僅 3–8 節），已微調為早 6 篇、晚 4 篇以平衡詩篇 132 篇，全天閱讀非常輕快。"
+    },
+    {
+      "day_number": 62,
+      "week_number": 9,
+      "chapter_ids": [
+        611,
+        612,
+        613,
+        614,
+        615,
+        616,
+        617,
+        618,
+        619,
+        620
+      ],
+      "display_range": "詩篇 133–142 篇",
+      "morning_chapters": [
+        611,
+        612,
+        613,
+        614,
+        615
+      ],
+      "evening_chapters": [
+        616,
+        617,
+        618,
+        619,
+        620
+      ],
+      "observation_prompt": "留意詩人如何在人生不同處境中讚美。",
+      "pace_note": null
+    },
+    {
+      "day_number": 63,
+      "week_number": 9,
+      "chapter_ids": [
+        621,
+        622,
+        623,
+        624,
+        625,
+        626,
+        627,
+        628,
+        629,
+        630
+      ],
+      "display_range": "詩篇 143–150 篇、箴言 1–2 章",
+      "morning_chapters": [
+        621,
+        622,
+        623,
+        624,
+        625
+      ],
+      "evening_chapters": [
+        626,
+        627,
+        628,
+        629,
+        630
+      ],
+      "observation_prompt": "比較詩篇末尾與箴言開頭對人的邀請。",
+      "pace_note": null
+    },
+    {
+      "day_number": 64,
+      "week_number": 10,
+      "chapter_ids": [
+        631,
+        632,
+        633,
+        634,
+        635,
+        636,
+        637,
+        638,
+        639,
+        640
+      ],
+      "display_range": "箴言 3–12 章",
+      "morning_chapters": [
+        631,
+        632,
+        633,
+        634,
+        635
+      ],
+      "evening_chapters": [
+        636,
+        637,
+        638,
+        639,
+        640
+      ],
+      "observation_prompt": "找一組智慧與愚昧的對比。",
+      "pace_note": null
+    },
+    {
+      "day_number": 65,
+      "week_number": 10,
+      "chapter_ids": [
+        641,
+        642,
+        643,
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650
+      ],
+      "display_range": "箴言 13–22 章",
+      "morning_chapters": [
+        641,
+        642,
+        643,
+        644,
+        645
+      ],
+      "evening_chapters": [
+        646,
+        647,
+        648,
+        649,
+        650
+      ],
+      "observation_prompt": "留意關於舌頭、回答和沉默的箴言。",
+      "pace_note": null
+    },
+    {
+      "day_number": 66,
+      "week_number": 10,
+      "chapter_ids": [
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660
+      ],
+      "display_range": "箴言 23–31 章、傳道書 1 章",
+      "morning_chapters": [
+        651,
+        652,
+        653,
+        654,
+        655
+      ],
+      "evening_chapters": [
+        656,
+        657,
+        658,
+        659,
+        660
+      ],
+      "observation_prompt": "把一句有關工作的箴言放回自己的日常。",
+      "pace_note": null
+    },
+    {
+      "day_number": 67,
+      "week_number": 10,
+      "chapter_ids": [
+        661,
+        662,
+        663,
+        664,
+        665,
+        666,
+        667,
+        668,
+        669,
+        670
+      ],
+      "display_range": "傳道書 2–11 章",
+      "morning_chapters": [
+        661,
+        662,
+        663,
+        664,
+        665
+      ],
+      "evening_chapters": [
+        666,
+        667,
+        668,
+        669,
+        670
+      ],
+      "observation_prompt": "讀傳道書時，留意「時候」與「日光之下」。",
+      "pace_note": null
+    },
+    {
+      "day_number": 68,
+      "week_number": 10,
+      "chapter_ids": [
+        671,
+        672,
+        673,
+        674,
+        675,
+        676,
+        677,
+        678,
+        679,
+        680
+      ],
+      "display_range": "傳道書 12 章、雅歌 1–8 章、以賽亞書 1 章",
+      "morning_chapters": [
+        671,
+        672,
+        673,
+        674,
+        675
+      ],
+      "evening_chapters": [
+        676,
+        677,
+        678,
+        679,
+        680
+      ],
+      "observation_prompt": "留意智慧書、情詩與先知書的語氣變化。",
+      "pace_note": null
+    },
+    {
+      "day_number": 69,
+      "week_number": 10,
+      "chapter_ids": [
+        681,
+        682,
+        683,
+        684,
+        685,
+        686,
+        687,
+        688,
+        689,
+        690
+      ],
+      "display_range": "以賽亞書 2–11 章",
+      "morning_chapters": [
+        681,
+        682,
+        683,
+        684,
+        685
+      ],
+      "evening_chapters": [
+        686,
+        687,
+        688,
+        689,
+        690
+      ],
+      "observation_prompt": "在警告之間，找一幅仍有盼望的畫面。",
+      "pace_note": null
+    },
+    {
+      "day_number": 70,
+      "week_number": 10,
+      "chapter_ids": [
+        691,
+        692,
+        693,
+        694,
+        695,
+        696,
+        697,
+        698,
+        699,
+        700
+      ],
+      "display_range": "以賽亞書 12–21 章",
+      "morning_chapters": [
+        691,
+        692,
+        693,
+        694,
+        695
+      ],
+      "evening_chapters": [
+        696,
+        697,
+        698,
+        699,
+        700
+      ],
+      "observation_prompt": "讀列國的信息，記下一個需要查背景的地名。",
+      "pace_note": null
+    },
+    {
+      "day_number": 71,
+      "week_number": 11,
+      "chapter_ids": [
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710
+      ],
+      "display_range": "以賽亞書 22–31 章",
+      "morning_chapters": [
+        701,
+        702,
+        703,
+        704,
+        705
+      ],
+      "evening_chapters": [
+        706,
+        707,
+        708,
+        709,
+        710
+      ],
+      "observation_prompt": "留意城邑的驕傲與投靠神的對比。",
+      "pace_note": null
+    },
+    {
+      "day_number": 72,
+      "week_number": 11,
+      "chapter_ids": [
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        719,
+        720
+      ],
+      "display_range": "以賽亞書 32–41 章",
+      "morning_chapters": [
+        711,
+        712,
+        713,
+        714,
+        715
+      ],
+      "evening_chapters": [
+        716,
+        717,
+        718,
+        719,
+        720
+      ],
+      "observation_prompt": "記下希西家遭遇威脅時的第一個動作。",
+      "pace_note": null
+    },
+    {
+      "day_number": 73,
+      "week_number": 11,
+      "chapter_ids": [
+        721,
+        722,
+        723,
+        724,
+        725,
+        726,
+        727,
+        728,
+        729,
+        730
+      ],
+      "display_range": "以賽亞書 42–51 章",
+      "morning_chapters": [
+        721,
+        722,
+        723,
+        724,
+        725
+      ],
+      "evening_chapters": [
+        726,
+        727,
+        728,
+        729,
+        730
+      ],
+      "observation_prompt": "從安慰的信息找一個關於更新的比喻。",
+      "pace_note": null
+    },
+    {
+      "day_number": 74,
+      "week_number": 11,
+      "chapter_ids": [
+        731,
+        732,
+        733,
+        734,
+        735,
+        736,
+        737,
+        738,
+        739,
+        740
+      ],
+      "display_range": "以賽亞書 52–61 章",
+      "morning_chapters": [
+        731,
+        732,
+        733,
+        734,
+        735
+      ],
+      "evening_chapters": [
+        736,
+        737,
+        738,
+        739,
+        740
+      ],
+      "observation_prompt": "留意僕人的形象，以及他如何對待受傷的人。",
+      "pace_note": null
+    },
+    {
+      "day_number": 75,
+      "week_number": 11,
+      "chapter_ids": [
+        741,
+        742,
+        743,
+        744,
+        745,
+        746,
+        747,
+        748,
+        749,
+        750
+      ],
+      "display_range": "以賽亞書 62–66 章、耶利米書 1–5 章",
+      "morning_chapters": [
+        741,
+        742,
+        743,
+        744,
+        745
+      ],
+      "evening_chapters": [
+        746,
+        747,
+        748,
+        749,
+        750
+      ],
+      "observation_prompt": "比較先知書的結尾與下一卷的呼召。",
+      "pace_note": null
+    },
+    {
+      "day_number": 76,
+      "week_number": 11,
+      "chapter_ids": [
+        751,
+        752,
+        753,
+        754,
+        755,
+        756,
+        757,
+        758,
+        759,
+        760
+      ],
+      "display_range": "耶利米書 6–15 章",
+      "morning_chapters": [
+        751,
+        752,
+        753,
+        754,
+        755
+      ],
+      "evening_chapters": [
+        756,
+        757,
+        758,
+        759,
+        760
+      ],
+      "observation_prompt": "留意百姓的敬拜和日常行為之間的落差。",
+      "pace_note": null
+    },
+    {
+      "day_number": 77,
+      "week_number": 11,
+      "chapter_ids": [
+        761,
+        762,
+        763,
+        764,
+        765,
+        766,
+        767,
+        768,
+        769,
+        770
+      ],
+      "display_range": "耶利米書 16–25 章",
+      "morning_chapters": [
+        761,
+        762,
+        763,
+        764,
+        765
+      ],
+      "evening_chapters": [
+        766,
+        767,
+        768,
+        769,
+        770
+      ],
+      "observation_prompt": "讀窯匠的比喻，先觀察器皿經過的過程。",
+      "pace_note": null
+    },
+    {
+      "day_number": 78,
+      "week_number": 12,
+      "chapter_ids": [
+        771,
+        772,
+        773,
+        774,
+        775,
+        776,
+        777,
+        778,
+        779,
+        780
+      ],
+      "display_range": "耶利米書 26–35 章",
+      "morning_chapters": [
+        771,
+        772,
+        773,
+        774,
+        775
+      ],
+      "evening_chapters": [
+        776,
+        777,
+        778,
+        779,
+        780
+      ],
+      "observation_prompt": "記下寫給被擄者的一項日常吩咐。",
+      "pace_note": null
+    },
+    {
+      "day_number": 79,
+      "week_number": 12,
+      "chapter_ids": [
+        781,
+        782,
+        783,
+        784,
+        785,
+        786,
+        787,
+        788,
+        789,
+        790
+      ],
+      "display_range": "耶利米書 36–45 章",
+      "morning_chapters": [
+        781,
+        782,
+        783,
+        784,
+        785
+      ],
+      "evening_chapters": [
+        786,
+        787,
+        788,
+        789,
+        790
+      ],
+      "observation_prompt": "跟著耶利米的處境，留意說真話的代價。",
+      "pace_note": null
+    },
+    {
+      "day_number": 80,
+      "week_number": 12,
+      "chapter_ids": [
+        791,
+        792,
+        793,
+        794,
+        795,
+        796,
+        797,
+        798,
+        799,
+        800
+      ],
+      "display_range": "耶利米書 46–52 章、耶利米哀歌 1–3 章",
+      "morning_chapters": [
+        791,
+        792,
+        793,
+        794,
+        795
+      ],
+      "evening_chapters": [
+        796,
+        797,
+        798,
+        799,
+        800
+      ],
+      "observation_prompt": "從城破到哀歌，停留在一個哀傷的畫面。",
+      "pace_note": "耶利米書 51 章（64 節）與耶利米哀歌 3 章（66 節）篇幅較長，維持早晚各 5 章，晚間讀哀歌時可放慢步調停駐默想。"
+    },
+    {
+      "day_number": 81,
+      "week_number": 12,
+      "chapter_ids": [
+        801,
+        802,
+        803,
+        804,
+        805,
+        806,
+        807,
+        808,
+        809,
+        810
+      ],
+      "display_range": "耶利米哀歌 4–5 章、以西結書 1–8 章",
+      "morning_chapters": [
+        801,
+        802,
+        803,
+        804,
+        805
+      ],
+      "evening_chapters": [
+        806,
+        807,
+        808,
+        809,
+        810
+      ],
+      "observation_prompt": "從哀告進入異象，先記下看得見的事物。",
+      "pace_note": null
+    },
+    {
+      "day_number": 82,
+      "week_number": 12,
+      "chapter_ids": [
+        811,
+        812,
+        813,
+        814,
+        815,
+        816,
+        817,
+        818,
+        819,
+        820
+      ],
+      "display_range": "以西結書 9–18 章",
+      "morning_chapters": [
+        811,
+        812,
+        813,
+        814,
+        815,
+        816
+      ],
+      "evening_chapters": [
+        817,
+        818,
+        819,
+        820
+      ],
+      "observation_prompt": "讀比喻時，分開記下圖像與經文本身的解釋。",
+      "pace_note": "以西結書 16 章長達 63 節，已調整為早 6 章、晚 4 章，讓晚間有充裕時間閱讀長篇比喻。"
+    },
+    {
+      "day_number": 83,
+      "week_number": 12,
+      "chapter_ids": [
+        821,
+        822,
+        823,
+        824,
+        825,
+        826,
+        827,
+        828,
+        829,
+        830
+      ],
+      "display_range": "以西結書 19–28 章",
+      "morning_chapters": [
+        821,
+        822,
+        823,
+        824,
+        825
+      ],
+      "evening_chapters": [
+        826,
+        827,
+        828,
+        829,
+        830
+      ],
+      "observation_prompt": "留意先知對權力和財富的提醒。",
+      "pace_note": null
+    },
+    {
+      "day_number": 84,
+      "week_number": 12,
+      "chapter_ids": [
+        831,
+        832,
+        833,
+        834,
+        835,
+        836,
+        837,
+        838,
+        839,
+        840
+      ],
+      "display_range": "以西結書 29–38 章",
+      "morning_chapters": [
+        831,
+        832,
+        833,
+        834,
+        835
+      ],
+      "evening_chapters": [
+        836,
+        837,
+        838,
+        839,
+        840
+      ],
+      "observation_prompt": "對照牧人、石心與枯骨所描繪的改變。",
+      "pace_note": null
+    },
+    {
+      "day_number": 85,
+      "week_number": 13,
+      "chapter_ids": [
+        841,
+        842,
+        843,
+        844,
+        845,
+        846,
+        847,
+        848,
+        849,
+        850
+      ],
+      "display_range": "以西結書 39–48 章",
+      "morning_chapters": [
+        841,
+        842,
+        843,
+        844,
+        845
+      ],
+      "evening_chapters": [
+        846,
+        847,
+        848,
+        849,
+        850
+      ],
+      "observation_prompt": "跟著聖殿的描述，留意水流經過的地方。",
+      "pace_note": null
+    },
+    {
+      "day_number": 86,
+      "week_number": 13,
+      "chapter_ids": [
+        851,
+        852,
+        853,
+        854,
+        855,
+        856,
+        857,
+        858,
+        859,
+        860
+      ],
+      "display_range": "但以理書 1–10 章",
+      "morning_chapters": [
+        851,
+        852,
+        853,
+        854,
+        855
+      ],
+      "evening_chapters": [
+        856,
+        857,
+        858,
+        859,
+        860
+      ],
+      "observation_prompt": "留意但以理與同伴在異鄉持守的習慣。",
+      "pace_note": null
+    },
+    {
+      "day_number": 87,
+      "week_number": 13,
+      "chapter_ids": [
+        861,
+        862,
+        863,
+        864,
+        865,
+        866,
+        867,
+        868,
+        869,
+        870
+      ],
+      "display_range": "但以理書 11–12 章、何西阿書 1–8 章",
+      "morning_chapters": [
+        861,
+        862,
+        863,
+        864,
+        865
+      ],
+      "evening_chapters": [
+        866,
+        867,
+        868,
+        869,
+        870
+      ],
+      "observation_prompt": "從異象進入家庭比喻，記下文體的改變。",
+      "pace_note": null
+    },
+    {
+      "day_number": 88,
+      "week_number": 13,
+      "chapter_ids": [
+        871,
+        872,
+        873,
+        874,
+        875,
+        876,
+        877,
+        878,
+        879,
+        880
+      ],
+      "display_range": "何西阿書 9–14 章、約珥書 1–3 章、阿摩司書 1 章",
+      "morning_chapters": [
+        871,
+        872,
+        873,
+        874,
+        875
+      ],
+      "evening_chapters": [
+        876,
+        877,
+        878,
+        879,
+        880
+      ],
+      "observation_prompt": "找出先知談及悔改時的一個動作。",
+      "pace_note": null
+    },
+    {
+      "day_number": 89,
+      "week_number": 13,
+      "chapter_ids": [
+        881,
+        882,
+        883,
+        884,
+        885,
+        886,
+        887,
+        888,
+        889,
+        890
+      ],
+      "display_range": "阿摩司書 2–9 章、俄巴底亞書 1 章、約拿書 1 章",
+      "morning_chapters": [
+        881,
+        882,
+        883,
+        884,
+        885
+      ],
+      "evening_chapters": [
+        886,
+        887,
+        888,
+        889,
+        890
+      ],
+      "observation_prompt": "留意阿摩司書中有關公平交易的提醒。",
+      "pace_note": null
+    },
+    {
+      "day_number": 90,
+      "week_number": 13,
+      "chapter_ids": [
+        891,
+        892,
+        893,
+        894,
+        895,
+        896,
+        897,
+        898,
+        899,
+        900
+      ],
+      "display_range": "約拿書 2–4 章、彌迦書 1–7 章",
+      "morning_chapters": [
+        891,
+        892,
+        893,
+        894,
+        895
+      ],
+      "evening_chapters": [
+        896,
+        897,
+        898,
+        899,
+        900
+      ],
+      "observation_prompt": "比較約拿與神看待尼尼微的眼光。",
+      "pace_note": null
+    },
+    {
+      "day_number": 91,
+      "week_number": 13,
+      "chapter_ids": [
+        901,
+        902,
+        903,
+        904,
+        905,
+        906,
+        907,
+        908,
+        909,
+        910
+      ],
+      "display_range": "那鴻書 1–3 章、哈巴谷書 1–3 章、西番雅書 1–3 章、哈該書 1 章",
+      "morning_chapters": [
+        901,
+        902,
+        903,
+        904,
+        905
+      ],
+      "evening_chapters": [
+        906,
+        907,
+        908,
+        909,
+        910
+      ],
+      "observation_prompt": "每換一卷，先記下說話的人和聽眾。",
+      "pace_note": null
+    },
+    {
+      "day_number": 92,
+      "week_number": 14,
+      "chapter_ids": [
+        911,
+        912,
+        913,
+        914,
+        915,
+        916,
+        917,
+        918,
+        919,
+        920
+      ],
+      "display_range": "哈該書 2 章、撒迦利亞書 1–9 章",
+      "morning_chapters": [
+        911,
+        912,
+        913,
+        914,
+        915
+      ],
+      "evening_chapters": [
+        916,
+        917,
+        918,
+        919,
+        920
+      ],
+      "observation_prompt": "留意重建聖殿的人如何面對灰心。",
+      "pace_note": null
+    },
+    {
+      "day_number": 93,
+      "week_number": 14,
+      "chapter_ids": [
+        921,
+        922,
+        923,
+        924,
+        925,
+        926,
+        927,
+        928,
+        929,
+        930
+      ],
+      "display_range": "撒迦利亞書 10–14 章、瑪拉基書 1–4 章、馬太福音 1 章",
+      "morning_chapters": [
+        921,
+        922,
+        923,
+        924,
+        925
+      ],
+      "evening_chapters": [
+        926,
+        927,
+        928,
+        929,
+        930
+      ],
+      "observation_prompt": "從先知的信息讀到耶穌家譜，認出一個熟悉的人。",
+      "pace_note": null
+    },
+    {
+      "day_number": 94,
+      "week_number": 14,
+      "chapter_ids": [
+        931,
+        932,
+        933,
+        934,
+        935,
+        936,
+        937,
+        938,
+        939,
+        940
+      ],
+      "display_range": "馬太福音 2–11 章",
+      "morning_chapters": [
+        931,
+        932,
+        933,
+        934,
+        935
+      ],
+      "evening_chapters": [
+        936,
+        937,
+        938,
+        939,
+        940
+      ],
+      "observation_prompt": "跟著耶穌走，留意祂先靠近了誰。",
+      "pace_note": null
+    },
+    {
+      "day_number": 95,
+      "week_number": 14,
+      "chapter_ids": [
+        941,
+        942,
+        943,
+        944,
+        945,
+        946,
+        947,
+        948,
+        949,
+        950
+      ],
+      "display_range": "馬太福音 12–21 章",
+      "morning_chapters": [
+        941,
+        942,
+        943,
+        944,
+        945
+      ],
+      "evening_chapters": [
+        946,
+        947,
+        948,
+        949,
+        950
+      ],
+      "observation_prompt": "選一個天國的比喻，記下令你意外的細節。",
+      "pace_note": null
+    },
+    {
+      "day_number": 96,
+      "week_number": 14,
+      "chapter_ids": [
+        951,
+        952,
+        953,
+        954,
+        955,
+        956,
+        957,
+        958,
+        959,
+        960
+      ],
+      "display_range": "馬太福音 22–28 章、馬可福音 1–3 章",
+      "morning_chapters": [
+        951,
+        952,
+        953,
+        954,
+        955
+      ],
+      "evening_chapters": [
+        956,
+        957,
+        958,
+        959,
+        960
+      ],
+      "observation_prompt": "從受難、復活到馬可的開場，留意敘事速度。",
+      "pace_note": "馬太福音 26–27 章（受難敘事）分別長達 75 節與 66 節，維持早晚各 5 章，建議放慢速度或分次聆聽。"
+    },
+    {
+      "day_number": 97,
+      "week_number": 14,
+      "chapter_ids": [
+        961,
+        962,
+        963,
+        964,
+        965,
+        966,
+        967,
+        968,
+        969,
+        970
+      ],
+      "display_range": "馬可福音 4–13 章",
+      "morning_chapters": [
+        961,
+        962,
+        963,
+        964,
+        965
+      ],
+      "evening_chapters": [
+        966,
+        967,
+        968,
+        969,
+        970
+      ],
+      "observation_prompt": "觀察門徒期待的地位與耶穌示範的服事。",
+      "pace_note": null
+    },
+    {
+      "day_number": 98,
+      "week_number": 14,
+      "chapter_ids": [
+        971,
+        972,
+        973,
+        974,
+        975,
+        976,
+        977,
+        978,
+        979,
+        980
+      ],
+      "display_range": "馬可福音 14–16 章、路加福音 1–7 章",
+      "morning_chapters": [
+        971,
+        972,
+        973,
+        974
+      ],
+      "evening_chapters": [
+        975,
+        976,
+        977,
+        978,
+        979,
+        980
+      ],
+      "observation_prompt": "從十字架走到另一卷福音書，留意見證人的聲音。",
+      "pace_note": "本日包含馬可福音 14 章（72 節）與新約最長的路加福音 1 章（80 節），已調整為早 4 章、晚 6 章，建議搭配有聲聖經輕鬆分段聆聽。"
+    },
+    {
+      "day_number": 99,
+      "week_number": 15,
+      "chapter_ids": [
+        981,
+        982,
+        983,
+        984,
+        985,
+        986,
+        987,
+        988,
+        989,
+        990
+      ],
+      "display_range": "路加福音 8–17 章",
+      "morning_chapters": [
+        981,
+        982,
+        983,
+        984,
+        985
+      ],
+      "evening_chapters": [
+        986,
+        987,
+        988,
+        989,
+        990
+      ],
+      "observation_prompt": "留意比喻中那些被尋找、被接待的人。",
+      "pace_note": null
+    },
+    {
+      "day_number": 100,
+      "week_number": 15,
+      "chapter_ids": [
+        991,
+        992,
+        993,
+        994,
+        995,
+        996,
+        997,
+        998,
+        999,
+        1000
+      ],
+      "display_range": "路加福音 18–24 章、約翰福音 1–3 章",
+      "morning_chapters": [
+        991,
+        992,
+        993,
+        994,
+        995
+      ],
+      "evening_chapters": [
+        996,
+        997,
+        998,
+        999,
+        1000
+      ],
+      "observation_prompt": "跟著以馬忤斯的兩個人，重讀他們轉身的時刻。",
+      "pace_note": null
+    },
+    {
+      "day_number": 101,
+      "week_number": 15,
+      "chapter_ids": [
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010
+      ],
+      "display_range": "約翰福音 4–13 章",
+      "morning_chapters": [
+        1001,
+        1002,
+        1003,
+        1004,
+        1005
+      ],
+      "evening_chapters": [
+        1006,
+        1007,
+        1008,
+        1009,
+        1010
+      ],
+      "observation_prompt": "比較不同的人與耶穌相遇後的反應。",
+      "pace_note": null
+    },
+    {
+      "day_number": 102,
+      "week_number": 15,
+      "chapter_ids": [
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020
+      ],
+      "display_range": "約翰福音 14–21 章、使徒行傳 1–2 章",
+      "morning_chapters": [
+        1011,
+        1012,
+        1013,
+        1014,
+        1015
+      ],
+      "evening_chapters": [
+        1016,
+        1017,
+        1018,
+        1019,
+        1020
+      ],
+      "observation_prompt": "從耶穌的告別讀到門徒聚集禱告。",
+      "pace_note": null
+    },
+    {
+      "day_number": 103,
+      "week_number": 15,
+      "chapter_ids": [
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030
+      ],
+      "display_range": "使徒行傳 3–12 章",
+      "morning_chapters": [
+        1021,
+        1022,
+        1023,
+        1024,
+        1025
+      ],
+      "evening_chapters": [
+        1026,
+        1027,
+        1028,
+        1029,
+        1030
+      ],
+      "observation_prompt": "找出初代教會處理分歧的一個做法。",
+      "pace_note": null
+    },
+    {
+      "day_number": 104,
+      "week_number": 15,
+      "chapter_ids": [
+        1031,
+        1032,
+        1033,
+        1034,
+        1035,
+        1036,
+        1037,
+        1038,
+        1039,
+        1040
+      ],
+      "display_range": "使徒行傳 13–22 章",
+      "morning_chapters": [
+        1031,
+        1032,
+        1033,
+        1034,
+        1035
+      ],
+      "evening_chapters": [
+        1036,
+        1037,
+        1038,
+        1039,
+        1040
+      ],
+      "observation_prompt": "跟著保羅的旅程，記下接待他的一個家庭。",
+      "pace_note": null
+    },
+    {
+      "day_number": 105,
+      "week_number": 15,
+      "chapter_ids": [
+        1041,
+        1042,
+        1043,
+        1044,
+        1045,
+        1046,
+        1047,
+        1048,
+        1049,
+        1050
+      ],
+      "display_range": "使徒行傳 23–28 章、羅馬書 1–4 章",
+      "morning_chapters": [
+        1041,
+        1042,
+        1043,
+        1044,
+        1045
+      ],
+      "evening_chapters": [
+        1046,
+        1047,
+        1048,
+        1049,
+        1050
+      ],
+      "observation_prompt": "留意保羅在不同聽眾面前如何講述自己的經歷。",
+      "pace_note": null
+    },
+    {
+      "day_number": 106,
+      "week_number": 16,
+      "chapter_ids": [
+        1051,
+        1052,
+        1053,
+        1054,
+        1055,
+        1056,
+        1057,
+        1058,
+        1059,
+        1060
+      ],
+      "display_range": "羅馬書 5–14 章",
+      "morning_chapters": [
+        1051,
+        1052,
+        1053,
+        1054,
+        1055
+      ],
+      "evening_chapters": [
+        1056,
+        1057,
+        1058,
+        1059,
+        1060
+      ],
+      "observation_prompt": "從羅馬書的勸勉，挑一個本週可實踐的動作。",
+      "pace_note": null
+    },
+    {
+      "day_number": 107,
+      "week_number": 16,
+      "chapter_ids": [
+        1061,
+        1062,
+        1063,
+        1064,
+        1065,
+        1066,
+        1067,
+        1068,
+        1069,
+        1070
+      ],
+      "display_range": "羅馬書 15–16 章、哥林多前書 1–8 章",
+      "morning_chapters": [
+        1061,
+        1062,
+        1063,
+        1064,
+        1065
+      ],
+      "evening_chapters": [
+        1066,
+        1067,
+        1068,
+        1069,
+        1070
+      ],
+      "observation_prompt": "留意保羅怎樣稱呼意見不同的弟兄姊妹。",
+      "pace_note": null
+    },
+    {
+      "day_number": 108,
+      "week_number": 16,
+      "chapter_ids": [
+        1071,
+        1072,
+        1073,
+        1074,
+        1075,
+        1076,
+        1077,
+        1078,
+        1079,
+        1080
+      ],
+      "display_range": "哥林多前書 9–16 章、哥林多後書 1–2 章",
+      "morning_chapters": [
+        1071,
+        1072,
+        1073,
+        1074,
+        1075
+      ],
+      "evening_chapters": [
+        1076,
+        1077,
+        1078,
+        1079,
+        1080
+      ],
+      "observation_prompt": "把愛的描述放回教會紛爭的脈絡來讀。",
+      "pace_note": null
+    },
+    {
+      "day_number": 109,
+      "week_number": 16,
+      "chapter_ids": [
+        1081,
+        1082,
+        1083,
+        1084,
+        1085,
+        1086,
+        1087,
+        1088,
+        1089,
+        1090
+      ],
+      "display_range": "哥林多後書 3–12 章",
+      "morning_chapters": [
+        1081,
+        1082,
+        1083,
+        1084,
+        1085
+      ],
+      "evening_chapters": [
+        1086,
+        1087,
+        1088,
+        1089,
+        1090
+      ],
+      "observation_prompt": "留意保羅如何坦白自己的軟弱。",
+      "pace_note": null
+    },
+    {
+      "day_number": 110,
+      "week_number": 16,
+      "chapter_ids": [
+        1091,
+        1092,
+        1093,
+        1094,
+        1095,
+        1096,
+        1097,
+        1098,
+        1099,
+        1100
+      ],
+      "display_range": "哥林多後書 13 章、加拉太書 1–6 章、以弗所書 1–3 章",
+      "morning_chapters": [
+        1091,
+        1092,
+        1093,
+        1094,
+        1095
+      ],
+      "evening_chapters": [
+        1096,
+        1097,
+        1098,
+        1099,
+        1100
+      ],
+      "observation_prompt": "選一個聖靈所結的果子，連到生活場景。",
+      "pace_note": null
+    },
+    {
+      "day_number": 111,
+      "week_number": 16,
+      "chapter_ids": [
+        1101,
+        1102,
+        1103,
+        1104,
+        1105,
+        1106,
+        1107,
+        1108,
+        1109,
+        1110
+      ],
+      "display_range": "以弗所書 4–6 章、腓立比書 1–4 章、歌羅西書 1–3 章",
+      "morning_chapters": [
+        1101,
+        1102,
+        1103,
+        1104,
+        1105
+      ],
+      "evening_chapters": [
+        1106,
+        1107,
+        1108,
+        1109,
+        1110
+      ],
+      "observation_prompt": "記下獄中書信裡出現的一句感謝。",
+      "pace_note": null
+    },
+    {
+      "day_number": 112,
+      "week_number": 16,
+      "chapter_ids": [
+        1111,
+        1112,
+        1113,
+        1114,
+        1115,
+        1116,
+        1117,
+        1118,
+        1119,
+        1120
+      ],
+      "display_range": "歌羅西書 4 章、帖撒羅尼迦前書 1–5 章、帖撒羅尼迦後書 1–3 章、提摩太前書 1 章",
+      "morning_chapters": [
+        1111,
+        1112,
+        1113,
+        1114,
+        1115
+      ],
+      "evening_chapters": [
+        1116,
+        1117,
+        1118,
+        1119,
+        1120
+      ],
+      "observation_prompt": "每換一封信，記下作者對收信人的一項掛念。",
+      "pace_note": null
+    },
+    {
+      "day_number": 113,
+      "week_number": 17,
+      "chapter_ids": [
+        1121,
+        1122,
+        1123,
+        1124,
+        1125,
+        1126,
+        1127,
+        1128,
+        1129,
+        1130
+      ],
+      "display_range": "提摩太前書 2–6 章、提摩太後書 1–4 章、提多書 1 章",
+      "morning_chapters": [
+        1121,
+        1122,
+        1123,
+        1124,
+        1125
+      ],
+      "evening_chapters": [
+        1126,
+        1127,
+        1128,
+        1129,
+        1130
+      ],
+      "observation_prompt": "留意保羅如何把所領受的交給下一代。",
+      "pace_note": null
+    },
+    {
+      "day_number": 114,
+      "week_number": 17,
+      "chapter_ids": [
+        1131,
+        1132,
+        1133,
+        1134,
+        1135,
+        1136,
+        1137,
+        1138,
+        1139,
+        1140
+      ],
+      "display_range": "提多書 2–3 章、腓利門書 1 章、希伯來書 1–7 章",
+      "morning_chapters": [
+        1131,
+        1132,
+        1133,
+        1134,
+        1135
+      ],
+      "evening_chapters": [
+        1136,
+        1137,
+        1138,
+        1139,
+        1140
+      ],
+      "observation_prompt": "比較保羅為阿尼西謀的請求與命令之間的差異。",
+      "pace_note": null
+    },
+    {
+      "day_number": 115,
+      "week_number": 17,
+      "chapter_ids": [
+        1141,
+        1142,
+        1143,
+        1144,
+        1145,
+        1146,
+        1147,
+        1148,
+        1149,
+        1150
+      ],
+      "display_range": "希伯來書 8–13 章、雅各書 1–4 章",
+      "morning_chapters": [
+        1141,
+        1142,
+        1143,
+        1144,
+        1145
+      ],
+      "evening_chapters": [
+        1146,
+        1147,
+        1148,
+        1149,
+        1150
+      ],
+      "observation_prompt": "從信心的見證讀到行動，選一個具體例子。",
+      "pace_note": null
+    },
+    {
+      "day_number": 116,
+      "week_number": 17,
+      "chapter_ids": [
+        1151,
+        1152,
+        1153,
+        1154,
+        1155,
+        1156,
+        1157,
+        1158,
+        1159,
+        1160
+      ],
+      "display_range": "雅各書 5 章、彼得前書 1–5 章、彼得後書 1–3 章、約翰一書 1 章",
+      "morning_chapters": [
+        1151,
+        1152,
+        1153,
+        1154,
+        1155
+      ],
+      "evening_chapters": [
+        1156,
+        1157,
+        1158,
+        1159,
+        1160
+      ],
+      "observation_prompt": "在不同書信裡，圈出關於忍耐或彼此相愛的勸勉。",
+      "pace_note": null
+    },
+    {
+      "day_number": 117,
+      "week_number": 17,
+      "chapter_ids": [
+        1161,
+        1162,
+        1163,
+        1164,
+        1165,
+        1166,
+        1167,
+        1168,
+        1169,
+        1170
+      ],
+      "display_range": "約翰一書 2–5 章、約翰二書 1 章、約翰三書 1 章、猶大書 1 章、啟示錄 1–3 章",
+      "morning_chapters": [
+        1161,
+        1162,
+        1163,
+        1164,
+        1165
+      ],
+      "evening_chapters": [
+        1166,
+        1167,
+        1168,
+        1169,
+        1170
+      ],
+      "observation_prompt": "從短書信走進啟示錄，留意寫給教會的話。",
+      "pace_note": null
+    },
+    {
+      "day_number": 118,
+      "week_number": 17,
+      "chapter_ids": [
+        1171,
+        1172,
+        1173,
+        1174,
+        1175,
+        1176,
+        1177,
+        1178,
+        1179,
+        1180
+      ],
+      "display_range": "啟示錄 4–13 章",
+      "morning_chapters": [
+        1171,
+        1172,
+        1173,
+        1174,
+        1175
+      ],
+      "evening_chapters": [
+        1176,
+        1177,
+        1178,
+        1179,
+        1180
+      ],
+      "observation_prompt": "讀異象時，先找出反覆出現的敬拜與呼聲。",
+      "pace_note": null
+    },
+    {
+      "day_number": 119,
+      "week_number": 17,
+      "chapter_ids": [
+        1181,
+        1182,
+        1183,
+        1184,
+        1185,
+        1186,
+        1187,
+        1188,
+        1189
+      ],
+      "display_range": "啟示錄 14–22 章",
+      "morning_chapters": [
+        1181,
+        1182,
+        1183,
+        1184,
+        1185
+      ],
+      "evening_chapters": [
+        1186,
+        1187,
+        1188,
+        1189
+      ],
+      "observation_prompt": "把新天新地的畫面與創世記開頭放在一起讀。",
+      "pace_note": null
+    }
+  ]
+}

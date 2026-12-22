@@ -1,0 +1,670 @@
+{
+  "version": "1.0.0",
+  "canon": "protestant_66",
+  "total_books": 66,
+  "total_chapters": 1189,
+  "old_testament_chapters": 929,
+  "new_testament_chapters": 260,
+  "books": [
+    {
+      "book_id": 1,
+      "book_name": "創世記",
+      "book_code": "GEN",
+      "testament": "OT",
+      "chapter_count": 50,
+      "start_chapter_id": 1,
+      "end_chapter_id": 50,
+      "unit": "章"
+    },
+    {
+      "book_id": 2,
+      "book_name": "出埃及記",
+      "book_code": "EXO",
+      "testament": "OT",
+      "chapter_count": 40,
+      "start_chapter_id": 51,
+      "end_chapter_id": 90,
+      "unit": "章"
+    },
+    {
+      "book_id": 3,
+      "book_name": "利未記",
+      "book_code": "LEV",
+      "testament": "OT",
+      "chapter_count": 27,
+      "start_chapter_id": 91,
+      "end_chapter_id": 117,
+      "unit": "章"
+    },
+    {
+      "book_id": 4,
+      "book_name": "民數記",
+      "book_code": "NUM",
+      "testament": "OT",
+      "chapter_count": 36,
+      "start_chapter_id": 118,
+      "end_chapter_id": 153,
+      "unit": "章"
+    },
+    {
+      "book_id": 5,
+      "book_name": "申命記",
+      "book_code": "DEU",
+      "testament": "OT",
+      "chapter_count": 34,
+      "start_chapter_id": 154,
+      "end_chapter_id": 187,
+      "unit": "章"
+    },
+    {
+      "book_id": 6,
+      "book_name": "約書亞記",
+      "book_code": "JOS",
+      "testament": "OT",
+      "chapter_count": 24,
+      "start_chapter_id": 188,
+      "end_chapter_id": 211,
+      "unit": "章"
+    },
+    {
+      "book_id": 7,
+      "book_name": "士師記",
+      "book_code": "JDG",
+      "testament": "OT",
+      "chapter_count": 21,
+      "start_chapter_id": 212,
+      "end_chapter_id": 232,
+      "unit": "章"
+    },
+    {
+      "book_id": 8,
+      "book_name": "路得記",
+      "book_code": "RUT",
+      "testament": "OT",
+      "chapter_count": 4,
+      "start_chapter_id": 233,
+      "end_chapter_id": 236,
+      "unit": "章"
+    },
+    {
+      "book_id": 9,
+      "book_name": "撒母耳記上",
+      "book_code": "1SA",
+      "testament": "OT",
+      "chapter_count": 31,
+      "start_chapter_id": 237,
+      "end_chapter_id": 267,
+      "unit": "章"
+    },
+    {
+      "book_id": 10,
+      "book_name": "撒母耳記下",
+      "book_code": "2SA",
+      "testament": "OT",
+      "chapter_count": 24,
+      "start_chapter_id": 268,
+      "end_chapter_id": 291,
+      "unit": "章"
+    },
+    {
+      "book_id": 11,
+      "book_name": "列王紀上",
+      "book_code": "1KI",
+      "testament": "OT",
+      "chapter_count": 22,
+      "start_chapter_id": 292,
+      "end_chapter_id": 313,
+      "unit": "章"
+    },
+    {
+      "book_id": 12,
+      "book_name": "列王紀下",
+      "book_code": "2KI",
+      "testament": "OT",
+      "chapter_count": 25,
+      "start_chapter_id": 314,
+      "end_chapter_id": 338,
+      "unit": "章"
+    },
+    {
+      "book_id": 13,
+      "book_name": "歷代志上",
+      "book_code": "1CH",
+      "testament": "OT",
+      "chapter_count": 29,
+      "start_chapter_id": 339,
+      "end_chapter_id": 367,
+      "unit": "章"
+    },
+    {
+      "book_id": 14,
+      "book_name": "歷代志下",
+      "book_code": "2CH",
+      "testament": "OT",
+      "chapter_count": 36,
+      "start_chapter_id": 368,
+      "end_chapter_id": 403,
+      "unit": "章"
+    },
+    {
+      "book_id": 15,
+      "book_name": "以斯拉記",
+      "book_code": "EZR",
+      "testament": "OT",
+      "chapter_count": 10,
+      "start_chapter_id": 404,
+      "end_chapter_id": 413,
+      "unit": "章"
+    },
+    {
+      "book_id": 16,
+      "book_name": "尼希米記",
+      "book_code": "NEH",
+      "testament": "OT",
+      "chapter_count": 13,
+      "start_chapter_id": 414,
+      "end_chapter_id": 426,
+      "unit": "章"
+    },
+    {
+      "book_id": 17,
+      "book_name": "以斯帖記",
+      "book_code": "EST",
+      "testament": "OT",
+      "chapter_count": 10,
+      "start_chapter_id": 427,
+      "end_chapter_id": 436,
+      "unit": "章"
+    },
+    {
+      "book_id": 18,
+      "book_name": "約伯記",
+      "book_code": "JOB",
+      "testament": "OT",
+      "chapter_count": 42,
+      "start_chapter_id": 437,
+      "end_chapter_id": 478,
+      "unit": "章"
+    },
+    {
+      "book_id": 19,
+      "book_name": "詩篇",
+      "book_code": "PSA",
+      "testament": "OT",
+      "chapter_count": 150,
+      "start_chapter_id": 479,
+      "end_chapter_id": 628,
+      "unit": "篇"
+    },
+    {
+      "book_id": 20,
+      "book_name": "箴言",
+      "book_code": "PRO",
+      "testament": "OT",
+      "chapter_count": 31,
+      "start_chapter_id": 629,
+      "end_chapter_id": 659,
+      "unit": "章"
+    },
+    {
+      "book_id": 21,
+      "book_name": "傳道書",
+      "book_code": "ECC",
+      "testament": "OT",
+      "chapter_count": 12,
+      "start_chapter_id": 660,
+      "end_chapter_id": 671,
+      "unit": "章"
+    },
+    {
+      "book_id": 22,
+      "book_name": "雅歌",
+      "book_code": "SNG",
+      "testament": "OT",
+      "chapter_count": 8,
+      "start_chapter_id": 672,
+      "end_chapter_id": 679,
+      "unit": "章"
+    },
+    {
+      "book_id": 23,
+      "book_name": "以賽亞書",
+      "book_code": "ISA",
+      "testament": "OT",
+      "chapter_count": 66,
+      "start_chapter_id": 680,
+      "end_chapter_id": 745,
+      "unit": "章"
+    },
+    {
+      "book_id": 24,
+      "book_name": "耶利米書",
+      "book_code": "JER",
+      "testament": "OT",
+      "chapter_count": 52,
+      "start_chapter_id": 746,
+      "end_chapter_id": 797,
+      "unit": "章"
+    },
+    {
+      "book_id": 25,
+      "book_name": "耶利米哀歌",
+      "book_code": "LAM",
+      "testament": "OT",
+      "chapter_count": 5,
+      "start_chapter_id": 798,
+      "end_chapter_id": 802,
+      "unit": "章"
+    },
+    {
+      "book_id": 26,
+      "book_name": "以西結書",
+      "book_code": "EZK",
+      "testament": "OT",
+      "chapter_count": 48,
+      "start_chapter_id": 803,
+      "end_chapter_id": 850,
+      "unit": "章"
+    },
+    {
+      "book_id": 27,
+      "book_name": "但以理書",
+      "book_code": "DAN",
+      "testament": "OT",
+      "chapter_count": 12,
+      "start_chapter_id": 851,
+      "end_chapter_id": 862,
+      "unit": "章"
+    },
+    {
+      "book_id": 28,
+      "book_name": "何西阿書",
+      "book_code": "HOS",
+      "testament": "OT",
+      "chapter_count": 14,
+      "start_chapter_id": 863,
+      "end_chapter_id": 876,
+      "unit": "章"
+    },
+    {
+      "book_id": 29,
+      "book_name": "約珥書",
+      "book_code": "JOL",
+      "testament": "OT",
+      "chapter_count": 3,
+      "start_chapter_id": 877,
+      "end_chapter_id": 879,
+      "unit": "章"
+    },
+    {
+      "book_id": 30,
+      "book_name": "阿摩司書",
+      "book_code": "AMO",
+      "testament": "OT",
+      "chapter_count": 9,
+      "start_chapter_id": 880,
+      "end_chapter_id": 888,
+      "unit": "章"
+    },
+    {
+      "book_id": 31,
+      "book_name": "俄巴底亞書",
+      "book_code": "OBA",
+      "testament": "OT",
+      "chapter_count": 1,
+      "start_chapter_id": 889,
+      "end_chapter_id": 889,
+      "unit": "章"
+    },
+    {
+      "book_id": 32,
+      "book_name": "約拿書",
+      "book_code": "JON",
+      "testament": "OT",
+      "chapter_count": 4,
+      "start_chapter_id": 890,
+      "end_chapter_id": 893,
+      "unit": "章"
+    },
+    {
+      "book_id": 33,
+      "book_name": "彌迦書",
+      "book_code": "MIC",
+      "testament": "OT",
+      "chapter_count": 7,
+      "start_chapter_id": 894,
+      "end_chapter_id": 900,
+      "unit": "章"
+    },
+    {
+      "book_id": 34,
+      "book_name": "那鴻書",
+      "book_code": "NAM",
+      "testament": "OT",
+      "chapter_count": 3,
+      "start_chapter_id": 901,
+      "end_chapter_id": 903,
+      "unit": "章"
+    },
+    {
+      "book_id": 35,
+      "book_name": "哈巴谷書",
+      "book_code": "HAB",
+      "testament": "OT",
+      "chapter_count": 3,
+      "start_chapter_id": 904,
+      "end_chapter_id": 906,
+      "unit": "章"
+    },
+    {
+      "book_id": 36,
+      "book_name": "西番雅書",
+      "book_code": "ZEP",
+      "testament": "OT",
+      "chapter_count": 3,
+      "start_chapter_id": 907,
+      "end_chapter_id": 909,
+      "unit": "章"
+    },
+    {
+      "book_id": 37,
+      "book_name": "哈該書",
+      "book_code": "HAG",
+      "testament": "OT",
+      "chapter_count": 2,
+      "start_chapter_id": 910,
+      "end_chapter_id": 911,
+      "unit": "章"
+    },
+    {
+      "book_id": 38,
+      "book_name": "撒迦利亞書",
+      "book_code": "ZEC",
+      "testament": "OT",
+      "chapter_count": 14,
+      "start_chapter_id": 912,
+      "end_chapter_id": 925,
+      "unit": "章"
+    },
+    {
+      "book_id": 39,
+      "book_name": "瑪拉基書",
+      "book_code": "MAL",
+      "testament": "OT",
+      "chapter_count": 4,
+      "start_chapter_id": 926,
+      "end_chapter_id": 929,
+      "unit": "章"
+    },
+    {
+      "book_id": 40,
+      "book_name": "馬太福音",
+      "book_code": "MAT",
+      "testament": "NT",
+      "chapter_count": 28,
+      "start_chapter_id": 930,
+      "end_chapter_id": 957,
+      "unit": "章"
+    },
+    {
+      "book_id": 41,
+      "book_name": "馬可福音",
+      "book_code": "MRK",
+      "testament": "NT",
+      "chapter_count": 16,
+      "start_chapter_id": 958,
+      "end_chapter_id": 973,
+      "unit": "章"
+    },
+    {
+      "book_id": 42,
+      "book_name": "路加福音",
+      "book_code": "LUK",
+      "testament": "NT",
+      "chapter_count": 24,
+      "start_chapter_id": 974,
+      "end_chapter_id": 997,
+      "unit": "章"
+    },
+    {
+      "book_id": 43,
+      "book_name": "約翰福音",
+      "book_code": "JHN",
+      "testament": "NT",
+      "chapter_count": 21,
+      "start_chapter_id": 998,
+      "end_chapter_id": 1018,
+      "unit": "章"
+    },
+    {
+      "book_id": 44,
+      "book_name": "使徒行傳",
+      "book_code": "ACT",
+      "testament": "NT",
+      "chapter_count": 28,
+      "start_chapter_id": 1019,
+      "end_chapter_id": 1046,
+      "unit": "章"
+    },
+    {
+      "book_id": 45,
+      "book_name": "羅馬書",
+      "book_code": "ROM",
+      "testament": "NT",
+      "chapter_count": 16,
+      "start_chapter_id": 1047,
+      "end_chapter_id": 1062,
+      "unit": "章"
+    },
+    {
+      "book_id": 46,
+      "book_name": "哥林多前書",
+      "book_code": "1CO",
+      "testament": "NT",
+      "chapter_count": 16,
+      "start_chapter_id": 1063,
+      "end_chapter_id": 1078,
+      "unit": "章"
+    },
+    {
+      "book_id": 47,
+      "book_name": "哥林多後書",
+      "book_code": "2CO",
+      "testament": "NT",
+      "chapter_count": 13,
+      "start_chapter_id": 1079,
+      "end_chapter_id": 1091,
+      "unit": "章"
+    },
+    {
+      "book_id": 48,
+      "book_name": "加拉太書",
+      "book_code": "GAL",
+      "testament": "NT",
+      "chapter_count": 6,
+      "start_chapter_id": 1092,
+      "end_chapter_id": 1097,
+      "unit": "章"
+    },
+    {
+      "book_id": 49,
+      "book_name": "以弗所書",
+      "book_code": "EPH",
+      "testament": "NT",
+      "chapter_count": 6,
+      "start_chapter_id": 1098,
+      "end_chapter_id": 1103,
+      "unit": "章"
+    },
+    {
+      "book_id": 50,
+      "book_name": "腓立比書",
+      "book_code": "PHP",
+      "testament": "NT",
+      "chapter_count": 4,
+      "start_chapter_id": 1104,
+      "end_chapter_id": 1107,
+      "unit": "章"
+    },
+    {
+      "book_id": 51,
+      "book_name": "歌羅西書",
+      "book_code": "COL",
+      "testament": "NT",
+      "chapter_count": 4,
+      "start_chapter_id": 1108,
+      "end_chapter_id": 1111,
+      "unit": "章"
+    },
+    {
+      "book_id": 52,
+      "book_name": "帖撒羅尼迦前書",
+      "book_code": "1TH",
+      "testament": "NT",
+      "chapter_count": 5,
+      "start_chapter_id": 1112,
+      "end_chapter_id": 1116,
+      "unit": "章"
+    },
+    {
+      "book_id": 53,
+      "book_name": "帖撒羅尼迦後書",
+      "book_code": "2TH",
+      "testament": "NT",
+      "chapter_count": 3,
+      "start_chapter_id": 1117,
+      "end_chapter_id": 1119,
+      "unit": "章"
+    },
+    {
+      "book_id": 54,
+      "book_name": "提摩太前書",
+      "book_code": "1TI",
+      "testament": "NT",
+      "chapter_count": 6,
+      "start_chapter_id": 1120,
+      "end_chapter_id": 1125,
+      "unit": "章"
+    },
+    {
+      "book_id": 55,
+      "book_name": "提摩太後書",
+      "book_code": "2TI",
+      "testament": "NT",
+      "chapter_count": 4,
+      "start_chapter_id": 1126,
+      "end_chapter_id": 1129,
+      "unit": "章"
+    },
+    {
+      "book_id": 56,
+      "book_name": "提多書",
+      "book_code": "TIT",
+      "testament": "NT",
+      "chapter_count": 3,
+      "start_chapter_id": 1130,
+      "end_chapter_id": 1132,
+      "unit": "章"
+    },
+    {
+      "book_id": 57,
+      "book_name": "腓利門書",
+      "book_code": "PHM",
+      "testament": "NT",
+      "chapter_count": 1,
+      "start_chapter_id": 1133,
+      "end_chapter_id": 1133,
+      "unit": "章"
+    },
+    {
+      "book_id": 58,
+      "book_name": "希伯來書",
+      "book_code": "HEB",
+      "testament": "NT",
+      "chapter_count": 13,
+      "start_chapter_id": 1134,
+      "end_chapter_id": 1146,
+      "unit": "章"
+    },
+    {
+      "book_id": 59,
+      "book_name": "雅各書",
+      "book_code": "JAS",
+      "testament": "NT",
+      "chapter_count": 5,
+      "start_chapter_id": 1147,
+      "end_chapter_id": 1151,
+      "unit": "章"
+    },
+    {
+      "book_id": 60,
+      "book_name": "彼得前書",
+      "book_code": "1PE",
+      "testament": "NT",
+      "chapter_count": 5,
+      "start_chapter_id": 1152,
+      "end_chapter_id": 1156,
+      "unit": "章"
+    },
+    {
+      "book_id": 61,
+      "book_name": "彼得後書",
+      "book_code": "2PE",
+      "testament": "NT",
+      "chapter_count": 3,
+      "start_chapter_id": 1157,
+      "end_chapter_id": 1159,
+      "unit": "章"
+    },
+    {
+      "book_id": 62,
+      "book_name": "約翰一書",
+      "book_code": "1JN",
+      "testament": "NT",
+      "chapter_count": 5,
+      "start_chapter_id": 1160,
+      "end_chapter_id": 1164,
+      "unit": "章"
+    },
+    {
+      "book_id": 63,
+      "book_name": "約翰二書",
+      "book_code": "2JN",
+      "testament": "NT",
+      "chapter_count": 1,
+      "start_chapter_id": 1165,
+      "end_chapter_id": 1165,
+      "unit": "章"
+    },
+    {
+      "book_id": 64,
+      "book_name": "約翰三書",
+      "book_code": "3JN",
+      "testament": "NT",
+      "chapter_count": 1,
+      "start_chapter_id": 1166,
+      "end_chapter_id": 1166,
+      "unit": "章"
+    },
+    {
+      "book_id": 65,
+      "book_name": "猶大書",
+      "book_code": "JUD",
+      "testament": "NT",
+      "chapter_count": 1,
+      "start_chapter_id": 1167,
+      "end_chapter_id": 1167,
+      "unit": "章"
+    },
+    {
+      "book_id": 66,
+      "book_name": "啟示錄",
+      "book_code": "REV",
+      "testament": "NT",
+      "chapter_count": 22,
+      "start_chapter_id": 1168,
+      "end_chapter_id": 1189,
+      "unit": "章"
+    }
+  ]
+}

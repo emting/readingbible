@@ -1,0 +1,8 @@
+{
+  "name": "讀經樂｜全本聖經共讀靜態資料集",
+  "description": "讀經樂 A131 新瓶裝新酒 119 天全本聖經共讀靜態資料集（66 卷、1,189 章、17 週分享主題、119 則每日觀察引導與早晚彈性切分）。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

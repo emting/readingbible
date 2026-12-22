@@ -1,0 +1,46 @@
+# ============================================================================
+# 讀經樂｜一起走完全本聖經（A131 新瓶裝新酒）
+# Cloudflare Pages Functions / Workers + D1 部署設定檔
+#
+# 【初始化與部署指令參考】
+# 1. 建立正式 D1 資料庫：
+#    wrangler d1 create bible-joy-a131-db
+#    （建立後將輸出的 database_id 填入下方 database_id 欄位）
+# 2. 套用資料表與 A131 試行種子資料（本機開發請加 --local，正式站請加 --remote）：
+#    wrangler d1 execute bible-joy-a131-db --local  --file=./db/schema.sql
+#    wrangler d1 execute bible-joy-a131-db --local  --file=./db/seed_a131.sql
+# 3. 設定 JWT 簽章密鑰（嚴禁寫入此檔案，必須透過 Cloudflare Secrets 注入）：
+#    wrangler secret put AUTH_JWT_SECRET
+# 4. 本機啟動開發伺服器：
+#    wrangler pages dev dist --d1=DB=bible-joy-a131-db
+# ============================================================================
+
+name = "bible-joy-a131"
+compatibility_date = "2026-04-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Cloudflare Pages 靜態建置輸出目錄（搭配 /functions/api/[[route]].ts）
+pages_build_output_dir = "dist"
+
+# 若改以獨立 Cloudflare Worker 部署，可啟用以下入口：
+# main = "workers/index.ts"
+
+[vars]
+APP_TIMEZONE = "Asia/Taipei"
+DEFAULT_GROUP_CODE = "A131"
+ALLOWED_ORIGIN = "https://bible-joy-a131.pages.dev"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bible-joy-a131-db"
+database_id = "REPLACE_WITH_YOUR_CLOUDFLARE_D1_DATABASE_ID"
+migrations_dir = "db"
+
+[env.preview]
+vars = { APP_TIMEZONE = "Asia/Taipei", DEFAULT_GROUP_CODE = "A131", ALLOWED_ORIGIN = "http://localhost:3000" }
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "bible-joy-a131-db-preview"
+database_id = "REPLACE_WITH_YOUR_PREVIEW_D1_DATABASE_ID"
+migrations_dir = "db"

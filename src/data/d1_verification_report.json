@@ -1,0 +1,416 @@
+{
+  "verified_at_note": "已透過真實 SQLite 引擎執行 schema.sql + seed_a131.sql 驗證通過",
+  "table_count": 12,
+  "index_count": 12,
+  "view_names": [
+    "v_leader_care_feed",
+    "v_user_reading_summary"
+  ],
+  "tables": [
+    {
+      "table_name": "care_requests",
+      "column_count": 14,
+      "columns": [
+        "request_id",
+        "group_id",
+        "team_id",
+        "requester_user_id",
+        "assigned_leader_id",
+        "backup_leader_id",
+        "status",
+        "preferred_contact_window",
+        "note_from_requester",
+        "requested_at",
+        "accepted_at",
+        "contacted_at",
+        "closed_at",
+        "withdrawn_at"
+      ],
+      "seeded_rows": 1
+    },
+    {
+      "table_name": "groups",
+      "column_count": 12,
+      "columns": [
+        "group_id",
+        "group_code",
+        "group_name",
+        "cohort_label",
+        "plan_id",
+        "start_date",
+        "total_days",
+        "companion_days",
+        "timezone",
+        "status",
+        "created_at",
+        "updated_at"
+      ],
+      "seeded_rows": 1
+    },
+    {
+      "table_name": "invitations",
+      "column_count": 10,
+      "columns": [
+        "invitation_id",
+        "group_id",
+        "team_id",
+        "token_hash",
+        "created_by",
+        "max_uses",
+        "used_count",
+        "expires_at",
+        "revoked_at",
+        "created_at"
+      ],
+      "seeded_rows": 0
+    },
+    {
+      "table_name": "private_notes",
+      "column_count": 9,
+      "columns": [
+        "note_id",
+        "user_id",
+        "chapter_id",
+        "day_number",
+        "scripture_ref",
+        "note_type",
+        "content",
+        "created_at",
+        "updated_at"
+      ],
+      "seeded_rows": 2
+    },
+    {
+      "table_name": "reading_logs",
+      "column_count": 4,
+      "columns": [
+        "user_id",
+        "chapter_id",
+        "read_mode",
+        "completed_at"
+      ],
+      "seeded_rows": 125
+    },
+    {
+      "table_name": "reading_milestones",
+      "column_count": 6,
+      "columns": [
+        "user_id",
+        "group_id",
+        "revisit_verse_ref",
+        "grateful_person",
+        "action_commitment",
+        "updated_at"
+      ],
+      "seeded_rows": 0
+    },
+    {
+      "table_name": "share_reactions",
+      "column_count": 4,
+      "columns": [
+        "share_id",
+        "user_id",
+        "reaction_type",
+        "created_at"
+      ],
+      "seeded_rows": 4
+    },
+    {
+      "table_name": "share_replies",
+      "column_count": 6,
+      "columns": [
+        "reply_id",
+        "share_id",
+        "author_user_id",
+        "content",
+        "deleted_at",
+        "created_at"
+      ],
+      "seeded_rows": 3
+    },
+    {
+      "table_name": "team_memberships",
+      "column_count": 8,
+      "columns": [
+        "membership_id",
+        "group_id",
+        "team_id",
+        "user_id",
+        "status",
+        "joined_at",
+        "left_at",
+        "transfer_note"
+      ],
+      "seeded_rows": 11
+    },
+    {
+      "table_name": "team_shares",
+      "column_count": 17,
+      "columns": [
+        "share_id",
+        "group_id",
+        "team_id",
+        "author_user_id",
+        "share_type",
+        "visibility",
+        "chapter_id",
+        "day_number",
+        "scripture_ref",
+        "content",
+        "replies_closed",
+        "companion_matched",
+        "needs_leader_attention",
+        "expires_at",
+        "deleted_at",
+        "created_at",
+        "updated_at"
+      ],
+      "seeded_rows": 7
+    },
+    {
+      "table_name": "teams",
+      "column_count": 10,
+      "columns": [
+        "team_id",
+        "group_id",
+        "team_name",
+        "max_members",
+        "captain_user_id",
+        "leader_user_id",
+        "backup_leader_user_id",
+        "status",
+        "created_at",
+        "updated_at"
+      ],
+      "seeded_rows": 2
+    },
+    {
+      "table_name": "users",
+      "column_count": 10,
+      "columns": [
+        "user_id",
+        "auth_subject",
+        "display_name",
+        "role",
+        "preferred_extra_chapters",
+        "reminder_enabled",
+        "consent_version",
+        "is_active",
+        "created_at",
+        "updated_at"
+      ],
+      "seeded_rows": 10
+    }
+  ],
+  "indexes": [
+    {
+      "name": "idx_care_requests_group_open",
+      "tbl_name": "care_requests"
+    },
+    {
+      "name": "idx_care_requests_one_open_per_user",
+      "tbl_name": "care_requests"
+    },
+    {
+      "name": "idx_private_notes_user_created",
+      "tbl_name": "private_notes"
+    },
+    {
+      "name": "idx_reading_logs_user_completed_at",
+      "tbl_name": "reading_logs"
+    },
+    {
+      "name": "idx_share_replies_share_active",
+      "tbl_name": "share_replies"
+    },
+    {
+      "name": "idx_team_memberships_one_active_per_group",
+      "tbl_name": "team_memberships"
+    },
+    {
+      "name": "idx_team_memberships_team_active",
+      "tbl_name": "team_memberships"
+    },
+    {
+      "name": "idx_team_memberships_user_active",
+      "tbl_name": "team_memberships"
+    },
+    {
+      "name": "idx_team_shares_author_created",
+      "tbl_name": "team_shares"
+    },
+    {
+      "name": "idx_team_shares_expires_at",
+      "tbl_name": "team_shares"
+    },
+    {
+      "name": "idx_team_shares_group_care",
+      "tbl_name": "team_shares"
+    },
+    {
+      "name": "idx_team_shares_team_feed",
+      "tbl_name": "team_shares"
+    }
+  ],
+  "checks": [
+    {
+      "id": "PRIV-01",
+      "title": "全面禁止上線時間追蹤欄位",
+      "passed": true,
+      "detail": "已檢查 12 張資料表，違規欄位數 = 0"
+    },
+    {
+      "id": "PRIV-02",
+      "title": "private_notes 物理隔離（無 team_id / visibility）",
+      "passed": true,
+      "detail": "欄位清單：note_id, user_id, chapter_id, day_number, scripture_ref, note_type, content, created_at, updated_at"
+    },
+    {
+      "id": "PRIV-03",
+      "title": "v_leader_care_feed 結構零接觸 reading_logs 與 private_notes",
+      "passed": true,
+      "detail": "View SQL 定義已透過正則與結構檢核，完全未引用私人進度與筆記表"
+    },
+    {
+      "id": "PRIV-04",
+      "title": "v_leader_care_feed 精準回傳待關懷項目且過濾私人內容",
+      "passed": true,
+      "detail": "回傳 4 筆待關注項目（shr_a131_04、care_a131_01、shr_a131_02、shr_a131_03），私人草稿與私人筆記零外洩"
+    },
+    {
+      "id": "IDEM-01",
+      "title": "chapter_id 嚴格限制 1..1189",
+      "passed": true,
+      "detail": "寫入 chapter_id=0 與 1190 均被 SQLite CHECK 約束攔截"
+    },
+    {
+      "id": "IDEM-02",
+      "title": "冪等去重與 1188 / 1189 完賽即時撤回",
+      "passed": true,
+      "detail": "漏 1 章=1188(完賽=0) → 補齊=1189(完賽=1) → 取消勾選=1188(完賽=0)"
+    },
+    {
+      "id": "TEAM-01",
+      "title": "固定小隊唯一性與換隊歷史保護",
+      "passed": true,
+      "detail": "重複加入第二個 active 小隊已被 Partial Unique Index 攔截，換隊紀錄（路得）保留完整"
+    }
+  ],
+  "care_feed_preview": [
+    {
+      "care_category": "companion_seek",
+      "item_id": "shr_a131_04",
+      "group_id": "grp_a131_2026s1",
+      "team_id": "team_a131_02",
+      "team_name": "芥菜種小隊",
+      "member_user_id": "usr_a131_member_05",
+      "member_display_name": "米利暗",
+      "item_status": "open",
+      "share_type": "prayer",
+      "scripture_ref": "出埃及記 16 章",
+      "summary_text": "最近家裡有些行程變動，心裡很容易為明天煩躁，請大家為我能有平靜安穩的心禱告。",
+      "contact_window": null,
+      "assigned_leader_id": "usr_a131_leader_02",
+      "backup_leader_id": "usr_a131_leader_01",
+      "other_reply_count": 0,
+      "created_at": "2026-04-12T03:00:00.000Z"
+    },
+    {
+      "care_category": "care_request",
+      "item_id": "care_a131_01",
+      "group_id": "grp_a131_2026s1",
+      "team_id": "team_a131_01",
+      "team_name": "活水小隊",
+      "member_user_id": "usr_a131_member_02",
+      "member_display_name": "小禾",
+      "item_status": "pending",
+      "share_type": "care_request",
+      "scripture_ref": null,
+      "summary_text": "想請組長這週陪我一起用有聲聖經聽一小段，聊一下最近的心境。",
+      "contact_window": "平日晚上 20:30–21:30",
+      "assigned_leader_id": "usr_a131_leader_01",
+      "backup_leader_id": "usr_a131_leader_02",
+      "other_reply_count": 0,
+      "created_at": "2026-04-12T02:30:00.000Z"
+    },
+    {
+      "care_category": "companion_seek",
+      "item_id": "shr_a131_02",
+      "group_id": "grp_a131_2026s1",
+      "team_id": "team_a131_01",
+      "team_name": "活水小隊",
+      "member_user_id": "usr_a131_member_02",
+      "member_display_name": "小禾",
+      "item_status": "open",
+      "share_type": "companion",
+      "scripture_ref": "出埃及記 11–15 章",
+      "summary_text": "這兩天出差剛回來，今天下班想先用聽的跟大家讀出埃及記，有人願意各自聽一段、晚上再留一句話嗎？",
+      "contact_window": null,
+      "assigned_leader_id": "usr_a131_leader_01",
+      "backup_leader_id": "usr_a131_leader_02",
+      "other_reply_count": 0,
+      "created_at": "2026-04-12T02:15:00.000Z"
+    },
+    {
+      "care_category": "unanswered_share",
+      "item_id": "shr_a131_03",
+      "group_id": "grp_a131_2026s1",
+      "team_id": "team_a131_01",
+      "team_name": "活水小隊",
+      "member_user_id": "usr_a131_member_03",
+      "member_display_name": "恩慈",
+      "item_status": "open",
+      "share_type": "question",
+      "scripture_ref": "出埃及記 4 章",
+      "summary_text": "讀到神使法老的心剛硬時有點卡住，不知道聚會時能不能一起討論這段的上下文？",
+      "contact_window": null,
+      "assigned_leader_id": "usr_a131_leader_01",
+      "backup_leader_id": "usr_a131_leader_02",
+      "other_reply_count": 0,
+      "created_at": "2026-04-11T15:00:00.000Z"
+    }
+  ],
+  "query_plans": [
+    {
+      "name": "計算個人完成總章數（reading_logs 複合主鍵 WITHOUT ROWID）",
+      "sql": "SELECT COUNT(*) FROM reading_logs WHERE user_id = 'usr_a131_member_01'",
+      "details": [
+        "SEARCH reading_logs USING COVERING INDEX idx_reading_logs_user_completed_at (user_id=?)"
+      ]
+    },
+    {
+      "name": "查詢個人前 60 章已讀集合（智慧補讀缺口運算）",
+      "sql": "SELECT chapter_id FROM reading_logs WHERE user_id = 'usr_a131_member_02' AND chapter_id <= 60",
+      "details": [
+        "SEARCH reading_logs USING PRIMARY KEY (user_id=? AND chapter_id<?)"
+      ]
+    },
+    {
+      "name": "撈取活水小隊有效動態牆（複合部分索引降冪）",
+      "sql": "SELECT share_id, share_type, content, created_at FROM team_shares WHERE team_id = 'team_a131_01' AND visibility = 'team' AND deleted_at IS NULL ORDER BY created_at DESC LIMIT 20",
+      "details": [
+        "SEARCH team_shares USING INDEX idx_team_shares_team_feed (team_id=? AND visibility=?)"
+      ]
+    },
+    {
+      "name": "帶領者陪伴中心查詢（v_leader_care_feed）",
+      "sql": "SELECT care_category, item_id, member_display_name, summary_text FROM v_leader_care_feed WHERE group_id = 'grp_a131_2026s1' ORDER BY created_at DESC",
+      "details": [
+        "CO-ROUTINE v_leader_care_feed",
+        "COMPOUND QUERY",
+        "LEFT-MOST SUBQUERY",
+        "SEARCH cr USING INDEX idx_care_requests_group_open (group_id=? AND status=?)",
+        "SEARCH u USING INDEX sqlite_autoindex_users_1 (user_id=?)",
+        "SEARCH t USING INDEX sqlite_autoindex_teams_1 (team_id=?)",
+        "UNION ALL",
+        "SEARCH ts USING INDEX idx_team_shares_group_care (group_id=? AND visibility=?)",
+        "CORRELATED SCALAR SUBQUERY 4",
+        "SEARCH sr USING INDEX idx_share_replies_share_active (share_id=?)",
+        "SEARCH u USING INDEX sqlite_autoindex_users_1 (user_id=?)",
+        "SEARCH t USING INDEX sqlite_autoindex_teams_1 (team_id=?)",
+        "SCAN v_leader_care_feed",
+        "USE TEMP B-TREE FOR ORDER BY"
+      ]
+    }
+  ]
+}
