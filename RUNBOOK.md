@@ -43,9 +43,16 @@ bun run check
 
 ```bash
 bunx wrangler d1 create bible-joy-a131-db
+```
+
+`d1 create` 會輸出新的 `database_id`。先把 `wrangler.toml` 的 `[[d1_databases]].database_id` 更新為該值，並用 `bun run validate:worker` 確認 Worker binding 指向目標資料庫，再執行：
+
+```bash
 bunx wrangler d1 execute bible-joy-a131-db --remote --file=./db/schema.sql
 bunx wrangler d1 execute bible-joy-a131-db --remote --file=./db/seed_a131.sql
 ```
+
+若只是初始化既有 production 資料庫，不要變更 `database_id`；先確認目前 binding 就是要初始化的資料庫。
 
 注意事項：
 
