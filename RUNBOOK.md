@@ -8,10 +8,11 @@
 | --- | --- | --- | --- |
 | local | 已內建 | `scripts/local-server.ts` 的記憶體 SQLite / 測試 seed | 本機開發與驗收 |
 | CI | 已內建 | Node SQLite in-memory；無遠端資源 | PR 最小工程基線 |
+| PR preview | `wrangler.toml` 有必填的空白 `previews = { }` | 刻意不綁定 D1；API 以 `D1_NOT_BOUND` 離線模式回應 | Cloudflare Workers Builds branch preview，避免寫入正式資料 |
 | staging | **尚未在 `wrangler.toml` 定義** | 不適用 | 需要時另開專用 PR 新增獨立 Worker 與獨立 D1 |
 | production | `wrangler.toml` top-level Worker `readingbible` | `bible-joy-a131-db` D1 | 正式服務 |
 
-目前沒有可安全使用的 `--env staging` 設定；不要在未補齊獨立 staging Worker、D1 與 secret 前自行假設 staging 存在。staging 絕不可共用 production D1 或 `AUTH_JWT_SECRET`。
+目前沒有可安全使用的 `--env staging` 設定；不要在未補齊獨立 staging Worker、D1 與 secret 前自行假設 staging 存在。staging 絕不可共用 production D1 或 `AUTH_JWT_SECRET`。PR preview 也不是 staging；若要讓 preview 測試登入/API，需另建 preview-safe D1 並透過 Cloudflare Preview secret 機制設定獨立 `AUTH_JWT_SECRET`。
 
 ## 本機開發與快速驗證
 
