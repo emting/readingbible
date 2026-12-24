@@ -20,6 +20,10 @@ main = "workers/index.ts"
 compatibility_date = "2026-04-01"
 compatibility_flags = ["nodejs_compat"]
 
+# Workers Previews 必填區塊。刻意不綁定 production D1 或 secret；
+# preview API 會以 D1_NOT_BOUND 離線模式回應，避免 PR preview 寫入正式資料。
+previews = { }
+
 # Vite 建置後之前端靜態資源與 PWA（/api/* 優先交由 Worker 處理）
 [assets]
 directory = "./dist"
